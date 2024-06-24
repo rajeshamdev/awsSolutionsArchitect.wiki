@@ -1,1 +1,1 @@
-Welcome to the awsSolutionsArchitect wiki!
+[Training Notes](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/AWS-Solutions-Architect-Notes)
