@@ -1,1 +1,2 @@
+[Create new repo using git cmd line](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/git-new-repo-create)
 [Training Notes](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/AWS-Solutions-Architect-Notes)
