@@ -77,6 +77,40 @@ Container services | AWS manages the infrastructure and foundation services, ope
 Abstracted services | AWS operates the infrastructure layer, operating system, and platforms, as well as server-side encryption and data protection. | You are responsible for managing customer data and protecting it through client-side encryption.
 
 
+# Protect the AWS Root User
+
+When you’re configuring access to any account, two terms come up frequently: authentication and authorization.
+
+**Authentication** : Authentication ensures that the user is who they say they are. Usernames and passwords are the most common types of authentication, but you may also work with other forms, such as token-based authentication or biometric data like a fingerprint. Authentication simply answers the question, “Are you who you say you are?”
+
+**Authorization**: Authorization is the process of giving users permission to access AWS resources and services. Authorization determines whether the user can perform an action—whether it be to read, edit, delete, or create resources. Authorization answers the question, “What actions can you perform?” 
+
+**What Is the AWS Root User?**
+
+When you first create an AWS account, you begin with a single sign-in identity that has complete access to all AWS services and resources in the account. This identity is called the AWS root user and is accessed by signing in with the email address and password that you used to create the account.
+
+The AWS root user has two sets of credentials associated with it.
+1. One set of credentials is the email address and password used to create the account. This allows you to access the AWS Management Console. 2. The second set of credentials is called access keys, which allow you to make programmatic requests from the 
+[AWS Command Line Interface (AWS CLI) or AWS API](https://trailhead.salesforce.com/content/learn/modules/aws-cloud-technical-professionals)
+
+Access keys consist of two parts:
+* An access key ID
+* A secret access key
+
+Similar to a username and password combination, you need both the access key ID and secret access key to authenticate your requests via the AWS CLI or AWS API. Access keys should be managed with the same security as an email address and password.
+
+**Follow Best Practices When Working with the AWS Root User**
+
+The root user has complete access to all AWS services and resources in your account, as well as your billing and personal information. Due to this, securely lock away the credentials associated with the root user and do not use the root user for everyday tasks.  To ensure the safety of the root user:
+
+* Choose a strong password for the root user.
+* Never share your root user password or access keys with anyone.
+* Disable or delete the access keys associated with the root user.
+* Do not use the root user for administrative tasks or everyday tasks.
+
+When is it OK to use the AWS root user? There are some tasks where it makes sense to use the AWS root user. [Check out this link](https://docs.aws.amazon.com/IAM/latest/UserGuide/security-creds.html#aws_tasks-that-require-root)
+
+
 
 # References
 
