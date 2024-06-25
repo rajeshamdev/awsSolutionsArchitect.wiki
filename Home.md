@@ -1,2 +1,2 @@
 1. [Create new repo using git cmd line](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/git-new-repo-create)
-1. [Cloud Technical Essentials Module 1](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/AWS-Solutions-Architect-Module1)
+1. [Cloud Technical Essentials](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/AWS-Cloud-Technical-Essentials)
