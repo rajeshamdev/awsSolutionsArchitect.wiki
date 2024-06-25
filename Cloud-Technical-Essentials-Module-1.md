@@ -55,3 +55,9 @@ AZs in Region are under 100 km or 60 miles from each other.
 1. [AWS: AWS Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az/)
 
 1. [AWS: AWS service endpoints](https://docs.aws.amazon.com/general/latest/gr/rande.html)
+
+1. [AWS Command Line Interface](https://aws.amazon.com/cli/)
+
+1. [Tools to Build on AWS](https://aws.amazon.com/developer/tools/)
+
+
