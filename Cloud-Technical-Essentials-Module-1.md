@@ -44,3 +44,12 @@ Inside every Region is a cluster of Availability Zones (AZ). An AZ consists of o
 
 AZs in Region are under 100 km or 60 miles from each other.
 
+
+
+# References
+
+1. [AWS: Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
+
+1. [AWS: AWS Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az/)
+
+1. [AWS: AWS service endpoints](https://docs.aws.amazon.com/general/latest/gr/rande.html)
