@@ -110,6 +110,9 @@ The root user has complete access to all AWS services and resources in your acco
 
 When is it OK to use the AWS root user? There are some tasks where it makes sense to use the AWS root user. [Check out this link](https://docs.aws.amazon.com/IAM/latest/UserGuide/security-creds.html#aws_tasks-that-require-root)
 
+# IAM
+
+Follow the [link](https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/id.html)
 
 
 # References
