@@ -1,4 +1,4 @@
-Questions on AWS services or specific questions related to AWS - [AWS repost](https://repost.aws/)
+
 
 # What is the Cloud? 
 
@@ -47,6 +47,8 @@ AZs in Region are under 100 km or 60 miles from each other.
 
 
 # References
+
+1. [AWS repost - Questions on services](https://repost.aws/)
 
 1. [AWS: Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
 
