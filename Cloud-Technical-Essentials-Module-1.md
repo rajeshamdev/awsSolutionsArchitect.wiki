@@ -44,6 +44,19 @@ Inside every Region is a cluster of Availability Zones (AZ). An AZ consists of o
 
 AZs in Region are under 100 km or 60 miles from each other.
 
+# Security and the AWS Shared Responsibility Model
+
+![Shared Responsibility Model](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/sharedRespModel.png)
+
+**WHAT IS AWS RESPONSIBLE FOR?**
+
+AWS is responsible for security of the cloud. This means AWS is required to protect and secure the infrastructure that runs all the services offered in the AWS Cloud. AWS is responsible for:
+
+Protecting and securing AWS Regions, Availability Zones, and data centers, down to the physical security of the buildings
+
+Managing the hardware, software, and networking components that run AWS services, such as the physical server, host operating systems, virtualization layers, and AWS networking components
+
+The level of responsibility AWS has depends on the service. AWS classifies services into three different categories. The following table provides information about each, as well as the AWS responsibility.
 
 
 # References
