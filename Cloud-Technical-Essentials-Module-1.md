@@ -25,7 +25,7 @@ In AWS, physical infrastructure makes up the AWS Global Infrastructure, in the f
 
 **Regions**:
 
-Regions are geographic locations worldwide where AWS hosts its data centers. Regions are independent from one another - this means that your data is not replicated from one Region to another, without your explicit consent and authorization.
+Regions are geographic locations worldwide where AWS hosts its data centers. Regions are independent from one another - this means that your data is not replicated from one Region to another, without your explicit consent and authorization. Each Region has minimum of 3 AZs.
 
 Consider four main aspects when deciding which AWS Region to host your applications and workloads: latency, price, service availability, and compliance.
 
@@ -40,5 +40,7 @@ Consider four main aspects when deciding which AWS Region to host your applicati
 
 **AVAILABILITY ZONES**
 
-Inside every Region is a cluster of Availability Zones (AZ). An AZ consists of one or more data centers with redundant power, networking, and connectivity. These data centers operate in discrete facilities with undisclosed locations. They are connected using redundant high-speed and low-latency links. AZs also have a code name. Since they’re located inside Regions, they can be addressed by appending a letter to the end of the Region code name. 
+Inside every Region is a cluster of Availability Zones (AZ). An AZ consists of one or more data centers with redundant power, networking, and connectivity. These data centers operate in discrete facilities with undisclosed locations. They are connected using redundant high-speed and low-latency links. AZs also have a code name. Since they’re located inside Regions, they can be addressed by appending a letter to the end of the Region code name.
+
+AZs in Region are under 100 km or 60 miles from each other.
 
