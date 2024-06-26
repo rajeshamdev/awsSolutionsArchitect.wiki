@@ -135,10 +135,15 @@ If you have containers running on Kubernetes and want an advanced orchestration 
 
 
 [AWS: Containers on AWS](https://aws.amazon.com/containers/services/)
+
 [Docker: What Is a Container?](https://www.docker.com/resources/what-container/)
+
 [AWS: Amazon Elastic Container Service](https://aws.amazon.com/ecs/)
+
 [Github: Amazon ECS Agent](https://github.com/aws/amazon-ecs-agent)
+
 [AWS: Amazon ECS container instances](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/create-capacity.html)
+
 [Coursera Course: Building Containerized Applications on AWS](https://www.coursera.org/learn/containerized-applications-on-aws)
 
 
