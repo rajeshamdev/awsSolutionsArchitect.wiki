@@ -214,10 +214,18 @@ AWS Lambda lets you run code without provisioning or managing servers, and you p
 ## Source Code
 
 You can find a tutorial on creating the AWS Lambda function as well as the code used in the AWS Lambda demo here: see 
-[AWS News Blog](https://aws.amazon.com/blogs/compute/resize-images-on-the-fly-with-amazon-s3-aws-lambda-and-amazon-api-gateway/)
-.
+[AWS News Blog](https://aws.amazon.com/blogs/compute/resize-images-on-the-fly-with-amazon-s3-aws-lambda-and-amazon-api-gateway/).
 
+[AWS: AWS Serverless resources](https://aws.amazon.com/serverless/getting-started/?serverless.sort-by=item.additionalFields.createdDate&serverless.sort-order=desc)
 
+[AWS: Building Applications with Serverless Architectures](https://aws.amazon.com/lambda/serverless-architectures-learn-more/)
+
+[AWS: Best practices for organizing larger serverless applications](https://aws.amazon.com/blogs/compute/best-practices-for-organizing-larger-serverless-applications/)
+
+[AWS: Managing AWS Lambda functions](https://docs.aws.amazon.com/lambda/latest/dg/lambda-functions.html)
+[AWS: 10 Things Serverless Architects Should Know](https://aws.amazon.com/blogs/architecture/ten-things-serverless-architects-should-know/)
+
+[AWS: AWS Alien Attack! A Serverless Adventure](https://alienattack.workshop.aws/)
 
 
 
