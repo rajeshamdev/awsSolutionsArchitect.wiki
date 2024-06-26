@@ -11,6 +11,8 @@ At a fundamental level, there are three types of compute options:
 
 [AWS: AWS Compute Blog](https://aws.amazon.com/blogs/compute/)
 
+# EC2 Instances Life Cycle
+
 1. When you launch an instance, it enters the pending state (1). When the instance is pending, billing has not started. At this stage, the instance is preparing to enter the running state. Pending is where AWS performs all actions needed to set up an instance, such as copying the AMI content to the root device and allocating the necessary networking components.
 
 1. When your instance is running (2), it's ready to use. **This is also the stage where billing begins**. As soon as an instance is running, you are then able to take other actions on the instance, such as reboot, terminate, stop, and stop-hibernate.
