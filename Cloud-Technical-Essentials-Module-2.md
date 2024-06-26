@@ -56,6 +56,46 @@ Amazon EC2 Spot Instances allow you to take advantage of unused EC2 capacity in 
 
 
 
+# Container Services on AWS
+
+AWS three main categories of compute - **virtual machines, containers, and serverless**. elopment, test, and production environments.
+
+## WHAT IS A CONTAINER?
+
+While containers are often referred to as a new technology, the idea started in the 1970s with certain Linux kernels having the ability to separate their processes through isolation. `A container is a standardized unit that packages up your code and all of its dependencies`. This package is designed to run reliably on any platform, because the container creates its own independent environment. This makes it easy to carry workloads from one place to another, such as from development to production or from on-premises to the cloud.
+
+## WHAT IS DOCKER?
+
+`Docker is a popular container runtime that simplifies the management of the entire operating system stack needed for container isolation, including networking and storage. Docker makes it easy to create, package, deploy, and run containers.`
+
+![VM vs Container](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/VMVsContainer.png)
+
+Containers share the same operating system and kernel as the host they exist on, whereas virtual machines contain their operating system. Since each virtual machine has to maintain a copy of an operating system, there’s a degree of wasted space. A container is more lightweight. They spin up quicker, almost instantly. This difference in startup time becomes instrumental when designing applications that need to scale quickly during input/output (I/O) bursts. While containers can provide speed, virtual machines offer you the full strength of an operating system and offer more resources, like package installation, a dedicated kernel, and more.
+
+## ORCHESTRATE CONTAINERS
+
+In AWS, containers run on EC2 instances. For example, you may have a large instance and run a few containers on that instance. While running one instance is easy to manage, it lacks high availability and scalability. Most companies and organizations run many containers on many EC2 instances across several Availability Zones. If you’re trying to manage your compute at a large scale, you need to know:
+
+* How to place your containers on your instances.
+* What happens if your container fails.
+* What happens if your instance fails.
+* How to monitor deployments of your containers.
+
+This coordination is handled by a container orchestration service. AWS offers two container orchestration services: 
+* **Amazon Elastic Container Service (ECS**)
+* **Amazon Elastic Kubernetes Service (EKS)**.
+
+## MANAGE CONTAINERS WITH AMAZON ELASTIC CONTAINER SERVICE (AMAZON ECS)
+
+Amazon ECS is an end-to-end container orchestration service that allows you to quickly spin up new containers and manage them across a cluster of EC2 instances.
+
+![ECS](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/ECS.png)
+
+To run and manage containers, install the `Amazon ECS Container Agent` on your EC2 instances. This agent is open source and responsible for communicating back to the Amazon ECS service about cluster management details. You can run this agent on both Linux and Windows AMIs. An instance with the container agent installed is often called a `container instance`.
+
+![ECS container agent](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/ECSAgent.png)
+
+
 
 
 
