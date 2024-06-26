@@ -95,8 +95,26 @@ To run and manage containers, install the `Amazon ECS Container Agent` on your E
 
 ![ECS container agent](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/ECSAgent.png)
 
+Once the Amazon ECS container instances are up and running, you can perform actions that include but are not limited to, launching and stopping containers, getting cluster state, scaling in and out, scheduling the placement of containers across your cluster, assigning permissions, and meeting availability requirements.
+
+To prepare your application to run on Amazon ECS, you create a task definition. The task definition is a text file, in JSON format, that describes one or more containers. A task definition is similar to a blueprint that describes the resources you need to run that container, such as CPU, memory, ports, images, storage, and networking information.
+
+Here is a simple task definition that you can use for your corporate director application. In this example, the runs on the Nginx web server.
 
 
+    {    
+     "family": "webserver",    
+     "containerDefinitions": [ {        
+          "name": "web",        
+          "image": "nginx",        
+          "memory": "100",        
+          "cpu": "99"    
+     } ],    
+     "requiresCompatibilities": [ "FARGATE" ],    
+     "networkMode": "awsvpc",    
+     "memory": "512",    
+     "cpu": "256"
+    }
 
 
 
