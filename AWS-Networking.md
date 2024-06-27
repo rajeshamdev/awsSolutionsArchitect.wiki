@@ -168,4 +168,5 @@ Network ACL are similar to firewall at the subnet level. A network ACL enables y
 |*       | All IPv4 traffic | All | All | 0.0.0.0/0 | DENY
 
 
+The** default network AC**L, shown in the table above, **allows all traffic in and out of your subnet**. To allow data to flow freely to your subnet, this is a good starting place.   However, you may want to restrict data at the subnet level. For example, if you have a web application, you might restrict your network to allow HTTPS traffic and remote desktop protocol (RDP) traffic to your web servers.
 
