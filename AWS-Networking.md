@@ -214,5 +214,16 @@ You learned in a previous unit that subnets can be used to segregate traffic bet
 This example allows you to define three tiers and isolate each tier with the security group rules you define. In this case, you only allow internet traffic to the web tier over HTTPS, Web Tier to Application Tier over HTTP, and Application tier to Database tier over MySQL. This is different from traditional on-premises environments, in which you isolate groups of resources via VLAN configuration. In AWS, security groups allow you to achieve the same isolation without tying it to your network. 
 
 
+[AWS: Route tables](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Route_Tables.html)
+
+[AWS: Example routing options](https://docs.aws.amazon.com/vpc/latest/userguide/route-table-options.html)
+
+[AWS: Working with routing tables](https://docs.aws.amazon.com/vpc/latest/userguide/WorkWithRouteTables.html)
+
+[AWS: Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
+
+[AWS: Security groups for your VPC](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+[AWS: I host a website on an EC2 instance. How do I allow my users to connect on HTTP (80) or HTTPS (443)?] (https://repost.aws/knowledge-center/connect-http-https-ec2)
 
 
