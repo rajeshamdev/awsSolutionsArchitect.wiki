@@ -31,20 +31,21 @@ EBS volumes act similarly to external drives in more than one way.
 
 You can scale Amazon EBS volumes in two ways. 
 
-Increase the volume size, as long as it doesn’t increase above the maximum size limit. For EBS volumes, the maximum amount of storage you can have is 16 TB. That means if you provision a 5 TB EBS volume, you can choose to increase the size of your volume until you get to 16 TB.
+1. Increase the volume size, as long as it doesn’t increase above the maximum size limit. For EBS volumes, the maximum amount of storage you can have is 16 TB. That means if you provision a 5 TB EBS volume, you can choose to increase the size of your volume until you get to 16 TB.
 
-Attach multiple volumes to a single Amazon EC2 instance. EC2 has a one-to-many relationship with EBS volumes. You can add these additional volumes during or after EC2 instance creation to provide more storage capacity for your hosts.
+1. Attach multiple volumes to a single Amazon EC2 instance. EC2 has a one-to-many relationship with EBS volumes. You can add these additional volumes during or after EC2 instance creation to provide more storage capacity for your hosts.
 
-Amazon EBS Use Cases
+**Amazon EBS Use Cases**
+
 Amazon EBS is useful when you need to retrieve data quickly and have data persist long-term. Volumes are commonly used in the following scenarios. 
 
-Operating systems: Boot/root volumes to store an operating system. The root device for an instance launched from an Amazon Machine Image (AMI) is typically an Amazon EBS volume. These are commonly referred to as EBS-backed AMIs. 
+* **Operating systems:** Boot/root volumes to store an operating system. The root device for an instance launched from an Amazon Machine Image (AMI) is typically an Amazon EBS volume. These are commonly referred to as EBS-backed AMIs. 
 
-Databases: A storage layer for databases running on Amazon EC2 that rely on transactional reads and writes.
+* **Databases:** A storage layer for databases running on Amazon EC2 that rely on transactional reads and writes.
 
-Enterprise applications: Amazon EBS provides reliable block storage to run business-critical applications.
+* **Enterprise applications:** Amazon EBS provides reliable block storage to run business-critical applications.
 
-Throughput-intensive applications: Applications that perform long, continuous reads and writes.
+* **Throughput-intensive applications:** Applications that perform long, continuous reads and writes.
 
 Amazon EBS Volume Types
 
