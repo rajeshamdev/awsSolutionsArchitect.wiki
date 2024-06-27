@@ -1,3 +1,3 @@
-[Module 1](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/Cloud-Technical-Essentials-Module-1)
+[AWS Global Infra, Security, IAM](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/Cloud-Technical-Essentials-Module-1)
 
-[Module 2](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/Cloud-Technical-Essentials-Module-2)
+[AWS Compute and Networking VPC Module 2](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/Cloud-Technical-Essentials-Module-2)
