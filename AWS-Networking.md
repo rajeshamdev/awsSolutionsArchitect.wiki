@@ -189,7 +189,7 @@ Since network ACLs are configured by default to allow incoming and outgoing traf
 
 **Secure Your EC2 Instances with Security Groups**
 
-The next layer of security is for your EC2 Instances. Here, you can create a firewall called a security group. The default configuration of a security group blocks all inbound traffic and allows all outbound traffic.  
+The next layer of security is for your EC2 Instances. Here, you can create a firewall called a security group. **The default configuration of a security group blocks all inbound traffic and allows all outbound traffic.**  
 
 ![Default Security Group](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/DefaultSecurityGroup.png)
 
