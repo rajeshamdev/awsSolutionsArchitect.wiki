@@ -152,7 +152,7 @@ If you associate a custom route table with a subnet, the subnet will use it inst
 ![Custome route table](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/CustomRouteTable.png)
 
 
-**Secure Your Subnets with Network ACLs**
+**Secure Subnets with Network ACLs**
 
 Network ACL are similar to firewall at the subnet level. A network ACL enables you to control what kind of traffic is allowed to enter or leave your subnet. You can configure this by setting up rules that define what you want to filter. Here’s an example.
 
