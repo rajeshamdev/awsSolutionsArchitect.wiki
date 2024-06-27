@@ -192,3 +192,27 @@ Since network ACLs are configured by default to allow incoming and outgoing traf
 The next layer of security is for your EC2 Instances. Here, you can create a firewall called a security group. The default configuration of a security group blocks all inbound traffic and allows all outbound traffic.  
 
 ![Default Security Group](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/DefaultSecurityGroup.png)
+
+
+You might be wondering: “Wouldn’t this block all EC2 instances from receiving the response of any customer requests?” Well, security groups are stateful, meaning they will remember if a connection is originally initiated by the EC2 instance or from the outside and temporarily allow traffic to respond without having to modify the inbound rules.   
+
+If you want your EC2 instance to accept traffic from the internet, you’ll need to open up inbound ports. If you have a web server, you may need to accept HTTP and HTTPS requests to allow that type of traffic in through your security group. You can create an inbound rule that will allow port 80 (HTTP) and port 443 (HTTPS) as shown below. 
+
+
+| Inbound rules |     |    |     |
+| ---           | --- | ---| --- |
+|Type | Protocol | Port Range | Source |
+|HTTP (80) | TCP (6) | 80 | 0.0.0.0/0 |
+|HTTP (80) | TCP (6) | 80 | ::/0 |
+|HTTPS (443) | TCP (6) | 443 | 0.0.0.0/0 |
+|HTTPS (443) | TCP (6) | 443 | ::/0 |
+
+You learned in a previous unit that subnets can be used to segregate traffic between computers in your network. Security groups can be used to do the same thing. A common design pattern is organizing your resources into different groups and creating security groups for each to control network communication between them.   
+
+![Example Security Group](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/ExampleSecrityGroup.png)
+
+This example allows you to define three tiers and isolate each tier with the security group rules you define. In this case, you only allow internet traffic to the web tier over HTTPS, Web Tier to Application Tier over HTTP, and Application tier to Database tier over MySQL. This is different from traditional on-premises environments, in which you isolate groups of resources via VLAN configuration. In AWS, security groups allow you to achieve the same isolation without tying it to your network. 
+
+
+
+
