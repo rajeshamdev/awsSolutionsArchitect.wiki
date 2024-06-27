@@ -316,7 +316,7 @@ Using this information, AWS will provision a network and IP addresses for that n
 
 **Create a Subnet**
 
-After you create your VPC, you need to create subnets inside of this network. Think of subnets as smaller networks inside your base network—or virtual area networks (VLANs) in a traditional, on-premises network. In an on-premises network, the typical use case for subnets is to isolate or optimize network traffic. In AWS, subnets are used for high availability and providing different connectivity options for your resources. When you create a subnet, you need to choose three settings:
+After you create your VPC, you need to create subnets inside of this network. Subnets are smaller networks inside your base network—or virtual area networks (VLANs) in a traditional, on-premises network. In an on-premises network, the typical use case for subnets is to isolate or optimize network traffic. In AWS, **subnets are used for high availability and providing different connectivity options for your resources**. When you create a subnet, you need to choose three settings:
 * The VPC you want your subnet to live in, in this case VPC (10.0.0.0/16).
 * The Availability Zone you want your subnet to live in, in this case AZ1.
 * A CIDR block for your subnet, which must be a subset of the VPC CIDR block, in this case 10.0.0.0/24.
