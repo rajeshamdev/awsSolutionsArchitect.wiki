@@ -19,8 +19,7 @@ As the name implies, Amazon EBS is a block-level storage device that you can att
 
  EBS volumes act similarly to external drives in more than one way.
 
-Most Amazon EBS volumes can only be connected with one computer at a time. Most EBS volumes have a one-to-one relationship with EC2 instances, so they cannot be shared by or attached to multiple instances at one time. Note: Recently, AWS announced the Amazon EBS multi-attach feature that enables volumes to be attached to multiple EC2 instances at one time. This feature is not available for all instance types and all instances must be in the same Availability Zone. Read more about this scenario in the 
-[EBS documentation](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes-multi.html).
+Most Amazon EBS volumes can only be connected with one computer at a time. Most EBS volumes have a one-to-one relationship with EC2 instances, so they cannot be shared by or attached to multiple instances at one time. _Note: Recently, AWS announced the Amazon EBS multi-attach feature that enables volumes to be attached to multiple EC2 instances at one time. This feature is not available for all instance types and all instances must be in the same Availability Zone. Read more about this scenario in the_ [EBS documentation](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes-multi.html).
 
 You can detach an EBS volume from one EC2 instance and attach it to another EC2 instance in the same Availability Zone, to access the data on it.
 
