@@ -275,7 +275,7 @@ Typically, you don’t see an IP address in this binary format. Instead, it’s 
 
 In the diagram below, the 32 bits are grouped into groups of 8 bits, also called **octets**. Each of these groups is converted into decimal format separated by a period.
 
-[32 bits grouped in 8 bits](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/32bitGroupedIn8Bits.png)
+![32 bits grouped in 8 bits](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/32bitGroupedIn8Bits.png)
 
 In the end, this is what is called an Ipv4 address. This is important to know when trying to communicate to a single computer. But remember, you’re working with a network. This is where CIDR Notation comes in.
 
