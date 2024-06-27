@@ -224,6 +224,6 @@ This example allows you to define three tiers and isolate each tier with the sec
 
 [AWS: Security groups for your VPC](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
-[AWS: I host a website on an EC2 instance. How do I allow my users to connect on HTTP (80) or HTTPS (443)?] (https://repost.aws/knowledge-center/connect-http-https-ec2)
+[AWS: I host a website on an EC2 instance. How do I allow my users to connect on HTTP 80 or HTTPS 443](https://repost.aws/knowledge-center/connect-http-https-ec2)
 
 
