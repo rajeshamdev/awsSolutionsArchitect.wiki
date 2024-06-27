@@ -59,6 +59,34 @@ Amazon EBS is useful when you need to retrieve data quickly and have data persis
 | Max Throughput/Volume | 1,000 MB/s | 250 MB/s | 500 MB/s | 250 MB/s |
 
 
+**Benefits of Using Amazon EBS**
+
+Here are the following benefits of using Amazon EBS (in case you need a quick cheat sheet).
+
+* **High availability:** When you create an EBS volume, it is automatically replicated within its Availability Zone to prevent data loss from single points of failure.
+
+* **Data persistence:** The storage persists even when your instance doesn’t.
+
+* **Data encryption:** All EBS volumes support encryption.
+
+* **Flexibility:** EBS volumes support on-the-fly changes. You can modify volume type, volume size, and input/output operations per second (IOPS) capacity without stopping your instance.
+
+* **Backups:** Amazon EBS provides you the ability to create backups of any EBS volume.
+
+**EBS Snapshots**
+
+Errors happen. One of those errors is not backing up data, and then, inevitably losing that data. To prevent this from happening to you, you should back up your data—even in AWS. Since your EBS volumes consist of the data from your Amazon EC2 instance, you’ll want to take backups of these volumes, called snapshots. 
+
+EBS snapshots are incremental backups that only save the blocks on the volume that have changed after your most recent snapshot. For example, if you have 10 GB of data on a volume, and only 2 GB of data have been modified since your last snapshot, only the 2 GB that have been changed are written to Amazon Simple Storage Service (Amazon S3). 
+
+When you take a snapshot of any of your EBS volumes, these backups are stored redundantly in multiple Availability Zones using Amazon S3. This aspect of storing the backup in Amazon S3 will be handled by AWS, so you won’t need to interact with Amazon S3 to work with your EBS snapshots. You simply manage them in the EBS console (which is part of the EC2 console). 
+
+EBS snapshots can be used to create multiple new volumes, whether they’re in the same Availability Zone or a different one. When you create a new volume from a snapshot, it’s an exact copy of the original volume at the time the snapshot was taken. 
+
+
+[AWS: Amazon Elastic Block Store (Amazon EBS)](https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html)
+[AWS: Amazon EBS FAQs](https://aws.amazon.com/ebs/faqs/)
+
 
 
 
