@@ -139,5 +139,15 @@ Creation of VPC automatically creates a route table called the main route table.
 
 ![Default Main Route Table](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/DefaultMainRouteTable.png)
 
+There are two main parts to this route table:
+1. **The destination**: range of IP addresses where you want your traffic to go. In the example of sending a letter, you need a destination to route the letter to the appropriate place. The same is true for routing traffic. In this case, the destination is the IP range of our VPC network.
+1. **The target**: connection through which to send the traffic. In this case, the traffic is routed through the **local VPC network**.
 
+**Custom Route Tables**
+
+While the main route table controls the routing for your VPC, you may want to be more granular about how you route your traffic for specific subnets. For example, your application may consist of a frontend and a database. You can create separate subnets for these resources and provide different routes for each of them.
+
+If you associate a custom route table with a subnet, the subnet will use it instead of the main route table. By default, each custom route table you create will have the local route already inside it, allowing communication to flow between all resources and subnets inside the VPC. 
+
+![Custome route table](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/CustomRouteTable.png)
 
