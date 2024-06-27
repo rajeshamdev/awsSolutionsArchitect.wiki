@@ -131,3 +131,13 @@ Since AWS reserves these five IP addresses, it can impact how you design your ne
 [AWS: VPCs and subnets](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html)
 
 
+# Amazon VPC Routing and Security
+
+**The Main Route Table**
+
+Creation of VPC automatically creates a route table called the main route table. **A route table contains a set of rules, called routes, that are used to determine where network traffic is directed**. AWS assumes that when you create a new VPC with subnets, you want traffic to flow between them. Therefore, **the default configuration of the main route table is to allow traffic between all subnets in the local network.** Below is an example of a main route table:
+
+![Default Main Route Table](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/DefaultMainRouteTable.png)
+
+
+
