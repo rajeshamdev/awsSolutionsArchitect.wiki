@@ -1,0 +1,133 @@
+# Networking on AWS
+
+**What is Networking?**
+
+Networking is how you connect computers around the world and allow them to communicate with one another. In this trail, you’ve already seen a few examples of networking. One is the AWS global infrastructure. AWS has created a network of resources using data centers, Availability Zones, and Regions.
+
+## Networking Basics
+
+Think about sending a letter. When sending a letter, there are three pieces of information you need:
+* The payload or letter inside the envelope.
+* The address of the sender in the From section.
+* The address of the recipient in the To section.
+
+Let’s go further. Each address must contain information such as:
+
+Name of sender and recipient
+
+Street
+
+City
+
+State or province
+
+Zip, area, or postal code
+
+Country
+
+You need all parts of an address to ensure your letter gets to its destination. Without the correct address, postal workers are not able to properly deliver the message. In the digital world, computers handle the delivery of messages in a similar way. This is called routing.
+
+**What are IP Addresses?** 
+
+In order to properly route your messages to a location, you need an address. Just like each home has a mail address, each computer has an IP address. However, instead of using the combination of street, city, state, zip code, and country, the IP address uses a combination of bits, 0s and 1s. 
+
+Here is an example of a 32-bit address in binary format:
+
+![32 bit address in binary](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/32bitAddressBinary.png)
+
+It’s called 32-bit because you have 32 digits.
+
+**What is IPV4 Notation?**
+
+Typically, you don’t see an IP address in this binary format. Instead, it’s converted into decimal format and noted as an Ipv4 address. 
+
+In the diagram below, the 32 bits are grouped into groups of 8 bits, also called **octets**. Each of these groups is converted into decimal format separated by a period.
+
+![32 bits grouped in 8 bits](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/32bitGroupedIn8Bits.png)
+
+In the end, this is what is called an Ipv4 address. This is important to know when trying to communicate to a single computer. But remember, you’re working with a network. This is where CIDR Notation comes in.
+
+**CIDR Notation**
+
+192.168.1.30 is a single IP address. If you wanted to express IP addresses between the range of 192.168.1.0 and 192.168.1.255, how can you do that? 
+
+One way is by using Classless Inter-Domain Routing (CIDR) notation. CIDR notation is a compressed way of specifying a range of IP addresses. Specifying a range determines how many IP addresses are available to you. 
+
+CIDR notation looks like this:
+
+![CIDR Notation](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/CIDR.png)
+
+
+It begins with a starting IP address and is separated by a forward slash (the “/” character) followed by a number. The number at the end specifies how many bits of the IP address are fixed. In this example, the first 24 bits of the IP address are fixed. The rest are flexible.
+
+![CIDR Detailed ](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/CIDRDetailed.png)
+
+32 total bits subtracted by 24 fixed bits leaves 8 flexible bits. Each of these flexible bits can be either 0 or 1, because they are binary. That means you have two choices for each of the 8 bits, providing 256 IP addresses in that IP range. 
+
+The higher the number after the /, the smaller the number of IP addresses in your network. For example, a range of 192.168.1.0/24 is smaller than 192.168.1.0/16. 
+
+When working with networks in the AWS Cloud, you choose your network size by using CIDR notation. In AWS, the smallest IP range you can have is /28, which provides you 16 IP addresses. The largest IP range you can have is a /16, which provides you with 65,536 IP addresses.
+
+[Stanford: Introduction to Computer Networking](https://web.stanford.edu/class/cs101/network-1-introduction.html)
+
+[Ionos: CIDR: What is classless inter-domain routing?](https://www.ionos.com/digitalguide/server/know-how/cidr-classless-inter-domain-routing/)
+
+
+# Intro to Amazon VPC (Virtual Private Cloud)
+
+A VPC is an isolated network you create in the AWS cloud, similar to a traditional network in a data center. When you create a VPC, you need to choose three main things:
+* The name of your VPC.
+* A Region for your VPC to live in. Each VPC spans multiple Availability Zones within the Region you choose.
+* An IP range for your VPC in CIDR notation. This determines the size of your network. Each VPC can have up to four /16 IP ranges.
+
+Using this information, AWS will provision a network and IP addresses for that network.    
+
+**Create a Subnet**
+
+After you create your VPC, you need to create subnets inside of this network. Subnets are smaller networks inside your base network—or virtual area networks (VLANs) in a traditional, on-premises network. In an on-premises network, the typical use case for subnets is to isolate or optimize network traffic. In AWS, **subnets are used for high availability and providing different connectivity options for your resources**. When you create a subnet, you need to choose three settings:
+* The VPC you want your subnet to live in, in this case VPC (10.0.0.0/16).
+* The Availability Zone you want your subnet to live in, in this case AZ1.
+* A CIDR block for your subnet, which must be a subset of the VPC CIDR block, in this case 10.0.0.0/24.
+
+When you launch an EC2 instance, you launch it inside a subnet, which will be located inside the Availability Zone you choose.
+
+**High Availability with A VPC**
+
+When you create your subnets, keep high availability in mind. In order to maintain redundancy and fault tolerance, create at least two subnets configured in two different Availability Zones.   
+
+As you learned earlier in the trail, it’s important to consider that “everything fails all the time.” In this case, if one of these AZs fail, you still have your resources in another AZ available as backup.   
+
+![VPC](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/vpc-subnets.png)
+  
+**Reserved IPs**
+
+For AWS to configure your VPC appropriately, AWS reserves five IP addresses in each subnet. These IP addresses are used for routing, Domain Name System (DNS), and network management.  
+
+For example, consider a VPC with the IP range 10.0.0.0/22. The VPC includes 1,024 total IP addresses. This is divided into four equal-sized subnets, each with a /24 IP range with 256 IP addresses. Out of each of those IP ranges, there are only 251 IP addresses that can be used because AWS reserves five.  
+
+![Reserved IPs ](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/ReservedIP.png)
+
+
+
+
+
+
+Since AWS reserves these five IP addresses, it can impact how you design your network. A common starting place for those who are new to the cloud is to create a VPC with a IP range of /16 and create subnets with a IP range of /24. This provides a large amount of IP addresses to work with at both the VPC and subnet level. 
+
+**Gateways**
+
+1. **Internet Gateway**: To enable internet connectivity for your VPC, you need to create an internet gateway. Think of this gateway as similar to a modem. Just as a modem connects your computer to the internet, the internet gateway connects your VPC to the internet. Unlike your modem at home, which sometimes goes down or offline, an internet gateway is highly available and scalable. After you create an internet gateway, you then need to attach it to your VPC.  
+
+1. **Virtual Private Gateway**: A virtual private gateway allows you to connect your AWS VPC to another private network. Once you create and attach a VGW to a VPC, the gateway acts as anchor on the AWS side of the connection. On the other side of the connection, you’ll need to connect a customer gateway to the other private network. A customer gateway device is a physical device or software application on your side of the connection. Once you have both gateways, you can then establish an encrypted VPN connection between the two sides. 
+
+[AWS: VPC with public and private subnets (NAT)](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Scenario2.html)
+
+[AWS: custom route tables](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Route_Tables.html#CustomRouteTables)
+
+[AWS: Customer Gateway](https://docs.aws.amazon.com/vpn/latest/s2svpn/how_it_works.html#CustomerGateway) 
+
+[AWS: What Is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
+
+[AWS: VPCs and subnets](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html)
+
+
