@@ -304,3 +304,14 @@ When working with networks in the AWS Cloud, you choose your network size by usi
 
 [Ionos: CIDR: What is classless inter-domain routing?](https://www.ionos.com/digitalguide/server/know-how/cidr-classless-inter-domain-routing/)
 
+
+# Intro to Amazon VPC (Virtual Private Cloud)
+
+A VPC is an isolated network you create in the AWS cloud, similar to a traditional network in a data center. When you create a VPC, you need to choose three main things:
+* The name of your VPC.
+* A Region for your VPC to live in. Each VPC spans multiple Availability Zones within the Region you choose.
+* An IP range for your VPC in CIDR notation. This determines the size of your network. Each VPC can have up to four /16 IP ranges.
+
+Using this information, AWS will provision a network and IP addresses for that network.    
+
+
