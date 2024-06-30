@@ -318,18 +318,13 @@ Here are a few important features of Amazon EBS that you need to know when compa
  * EBS volumes are replicated across multiple servers in a single Availability Zone.
  * Most EBS volumes can only be attached to a single EC2 instance at a time.
 
-Amazon S3
-If your data doesn’t change that often, Amazon S3 might be a more cost-effective and scalable storage solution. S3 is ideal for storing static web content and media, backups and archiving, data for analytics, and can even be used to host entire static websites with custom domain names.Here are a few important features of Amazon S3 to know about when comparing it to other services. 
+1. **Amazon S3:** If your data doesn’t change that often, Amazon S3 might be a more cost-effective and scalable storage solution. S3 is ideal for storing static web content and media, backups and archiving, data for analytics, and can even be used to host entire static websites with custom domain names.Here are a few important features of Amazon S3 to know about when comparing it to other services.
+ * It is object storage.
+ * You pay for what you use (you don’t have to provision storage in advance).
+ * Amazon S3 replicates your objects across multiple Availability Zones in a Region.
+ * Amazon S3 is not storage attached to compute.
 
-It is object storage.
-
-You pay for what you use (you don’t have to provision storage in advance).
-
-Amazon S3 replicates your objects across multiple Availability Zones in a Region.
-
-Amazon S3 is not storage attached to compute.
-
-Amazon Elastic File System (Amazon EFS) and Amazon FSx
+1. **Amazon Elastic File System (Amazon EFS) and Amazon FSx**
 In this module, you’ve already learned about Amazon S3 and Amazon EBS. You learned that S3 uses a flat namespace and isn’t meant to serve as a standalone file system. You also learned most EBS volumes can only be attached to one EC2 instance at a time. So, if you need file storage on AWS, which service should you use?For file storage that can mount on to multiple EC2 instances, you can use Amazon Elastic File System (Amazon EFS) or Amazon FSx. Use the following table for more information about each of these services. 
 
 
