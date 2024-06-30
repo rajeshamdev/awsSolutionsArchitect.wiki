@@ -132,7 +132,7 @@ EBS snapshots can be used to create multiple new volumes, whether they’re in t
 
 1. Most EBS volumes are only connected to one EC2 instance at a time. Multi-attach is not supported by all volume and instance types. Eventually, as my app scales, I'll need to figure out how to access those photos from all of my instances, that's an issue.
 
-1. EBS volume has size limitations.
+1. EBS volume has size limitations, 16 TB per volume.
 
 AWS has a service called Amazon Simple Storage Service or Amazon S3:
 * was designed to be a standalone storage solution that isn't tied to compute, so you don't mount this type of storage onto your EC2 instances. Instead, you can access your data through URLs from anywhere on the web, which gives this service its nickname, storage for the internet.
