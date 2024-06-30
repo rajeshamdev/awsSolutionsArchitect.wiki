@@ -134,7 +134,11 @@ EBS snapshots can be used to create multiple new volumes, whether they’re in t
 
 1. EBS volume has size limitations.
 
-AWS has a service called Amazon Simple Storage Service or Amazon S3 that was designed to be a standalone storage solution that isn't tied to compute, so you don't mount this type of storage onto your EC2 instances. Instead, you can access your data through URLs from anywhere on the web, which gives this service its nickname, storage for the internet. S3 also allows you to store as many objects as you'd like with an individual object size limit of 5 TB. The underlying storage type for S3 is object storage. That means that all of the same characteristics of object storage are also characteristics of S3. So S3 uses a flat structure. It uses unique identifiers to look up objects when requested. S3 is also considered distributed storage, meaning that we store your data across multiple different facilities within one AWS region. This is what makes S3 designed for 99.99% availability and gives it 11 nines of durability.
+AWS has a service called Amazon Simple Storage Service or Amazon S3:
+* was designed to be a standalone storage solution that isn't tied to compute, so you don't mount this type of storage onto your EC2 instances. Instead, you can access your data through URLs from anywhere on the web, which gives this service its nickname, storage for the internet.
+ * S3 also allows you to store as many objects as you'd like with an individual object size limit of 5 TB.
+ * The underlying storage type for S3 is object storage. That means that all of the same characteristics of object storage are also characteristics of S3. So S3 uses a flat structure. It uses unique identifiers to look up objects when requested.
+* S3 is also considered distributed storage, meaning that we store your data across multiple different facilities within one AWS region. This is what makes S3 designed for 99.99% availability and gives it 11 nines of durability.
 
 
 
