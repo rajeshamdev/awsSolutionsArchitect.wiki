@@ -328,3 +328,15 @@ Here are a few important features of Amazon EBS that you need to know when compa
 In this module, you’ve already learned about Amazon S3 and Amazon EBS. You learned that S3 uses a flat namespace and isn’t meant to serve as a standalone file system. You also learned most EBS volumes can only be attached to one EC2 instance at a time. So, if you need file storage on AWS, which service should you use? For file storage that can mount on to multiple EC2 instances, you can use Amazon Elastic File System (Amazon EFS) or Amazon FSx. Use the following table for more information about each of these services. 
 
 
+| Service | Characteristic | More Information |
+| --- | --- | --- |
+| Amazon Elastic File System (EFS) | Fully managed NFS file system. | [EFS FAQs](https://aws.amazon.com/efs/faq/) |
+| Amazon FSx for Windows File Server | Fully managed file server built on Windows Server that supports the SMB protocol. | [FSx for Windows File Server FAQs](https://aws.amazon.com/fsx/windows/faqs/?nc=sn&loc=8) |
+| Amazon FSx for Lustre | Fully managed Lustre file system that integrates with S3. | [FSx for Lustre FAQs](https://aws.amazon.com/fsx/lustre/faqs/?nc=sn&loc=5)|
+
+Here are a few important features of Amazon EFS and FSx to know about when comparing them to other services. 
+* It is file storage.
+* You pay for what you use (you don’t have to provision storage in advance).
+* Amazon EFS and Amazon FSx can be mounted onto multiple EC2 instances.
+
+
