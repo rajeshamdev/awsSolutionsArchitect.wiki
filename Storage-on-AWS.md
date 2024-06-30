@@ -339,4 +339,12 @@ Here are a few important features of Amazon EFS and FSx to know about when compa
 * You pay for what you use (you don’t have to provision storage in advance).
 * Amazon EFS and Amazon FSx can be mounted onto multiple EC2 instances.
 
+[AWS: Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Storage.html)
 
+[AWS: Cloud Storage on AWS](https://aws.amazon.com/products/storage/)
+
+[Amazon EFS How it works](https://docs.aws.amazon.com/efs/latest/ug/how-it-works.html)
+
+[Amazon FSx for Windows File Server](https://aws.amazon.com/fsx/windows/)
+
+[Amazon FSx for Lustre](https://aws.amazon.com/fsx/lustre/)
