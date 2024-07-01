@@ -93,3 +93,7 @@ Amazon RDS enables you to create and manage relational databases in the cloud wi
 # Engine Options
 
 ![RDS Engines](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/AWSRDSEngines.png)
+
+**Note:** The cloud native option,** Amazon Aurora, is a MySQL and PostgreSQL-compatible database** built for the cloud. It is more durable, more available, and provides faster performance than the Amazon RDS version of MySQL and PostgreSQL. To learn more about Amazon Aurora, view the 
+
+
