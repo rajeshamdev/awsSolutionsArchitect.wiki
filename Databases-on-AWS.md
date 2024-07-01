@@ -97,3 +97,11 @@ Amazon RDS enables you to create and manage relational databases in the cloud wi
 **Note:** The cloud native option,** Amazon Aurora, is a MySQL and PostgreSQL-compatible database** built for the cloud. It is more durable, more available, and provides faster performance than the Amazon RDS version of MySQL and PostgreSQL. To learn more about Amazon Aurora, view the 
 
 
+# DB Instances
+
+Just like the databases that you would build and manage yourself, _**Amazon RDS is built off of compute and storage**_. The compute portion is called the DB (database) instance, which runs the database engine. Depending on the engine of the DB instance you choose, the engine will have different supported features and configurations. **A DB instance can contain multiple databases with the same engine**, and each database can contain multiple tables.  Underneath the DB instance is an EC2 instance. However, this instance is managed through the Amazon RDS console instead of the Amazon EC2 console. When you create your DB instance, you choose the instance type and size. Amazon RDS supports three instance families:
+ * **Standard**: which include general-purpose instances
+ * **Memory Optimized**: which are optimized for memory-intensive applications
+ * **Burstable Performance**: which provides a baseline performance level, with the ability to burst to full CPU usage.
+
+
