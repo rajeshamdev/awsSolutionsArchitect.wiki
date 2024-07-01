@@ -134,26 +134,10 @@ You don’t want to lose any of that precious cat information. To take regular b
 
 Automated backups are turned on by default. This backs up your entire DB instance (not just individual databases on the instance), and your transaction logs. When you create your DB instance, you set a backup window that is the period of time that automatic backups occur. Typically, you want to set these windows during a time when your database experiences little activity because it can cause increased latency and downtime.  
 
-You can retain your automated backups between 0 and 35 days. You might ask yourself, “Why set automated backups for 0 days?” The 0 days setting actually disables automatic backups from happening. Keep in mind that if you set it to 0, it will also delete all existing automated backups. This is not ideal, as the benefit of having automated backups is having the ability to do point-in-time recovery.    
-
-
-
-
-# DB Options on AWS
-
-* **Amazon RDS** and relational databases, and that was the default option for businesses for a long time. RDS option charges per hour of instance run time, so we will get charged for the running instances regardless of whether we're using it or not. 
-
-* **Amazon DynamoDB** is a NoSQL database that is great for storing key value pairs or document data. This service works great at a massive scale and provides millisecond latency. It also charges based on the usage of the table and the amount of data that you are reading from the table, not by the hour or by the second. This is a better option for our simple employee lookup table.
-
-* **Amazon DocumentDB**: It's great for content management, catalogs, or user profiles.
-
-* **Amazon Neptune:**  a graph database engineered for social networking and recommendation engines, but it's also good for use cases like fraud detection
-
-* **Amazon QLDB, or Quantum Ledger Databas**  supply chain that you have to track with assurances that nothing is lost, or you have a banking system or financial records that require 100% immutability. What you really need is an immutable ledger, It's an immutable system of record where any entry can never be removed, and therefore is great for industries that need to be audited for regulatory and compliance reasons. 
+You can retain your automated backups between 0 and 35 days. You might ask yourself, “Why set automated backups for 0 days?” The 0 days setting actually disables automatic backups from happening. Keep in mind that if you set it to 0, it will also delete all existing automated backups. This is not ideal, as the benefit of having automated backups is having the ability to do point-in-time recovery.
 
 
 # Amazon DynamoDB
-
 
 Amazon DynamoDB is a fully managed NoSQL database service that provides fast and predictable performance with seamless scalability. DynamoDB lets you offload the administrative burdens of operating and scaling a distributed database so that you don't have to worry about hardware provisioning, setup and configuration, replication, software patching, or cluster scaling. 
 
