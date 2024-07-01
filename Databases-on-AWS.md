@@ -106,4 +106,10 @@ Just like the databases that you would build and manage yourself, _**Amazon RDS 
 
 ![DB Instance Size](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/DBInstance.png)
 
+The DB instance you choose affects how much processing power and memory it has. Not all of the options are available to you, depending on the engine that you choose. You can find more information about the DB instance types in the resources section of this unit.  Much like a regular EC2 instance, the DB instance uses Amazon Elastic Block Store (EBS) volumes as its storage layer. You can choose between three types of EBS volume storage:
+ * General purpose (SSD)
+ * Provisioned IOPS (SSD)
+ * Magnetic storage (not recommended)
+
+
 
