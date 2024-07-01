@@ -111,5 +111,7 @@ The DB instance you choose affects how much processing power and memory it has. 
  * Provisioned IOPS (SSD)
  * Magnetic storage (not recommended)
 
+![DB Storage](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/DBStorage.png)
+
 
 
