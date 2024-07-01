@@ -81,3 +81,11 @@ If you want to shift even more of the work to AWS, you can use a managed databas
 
 
 
+
+# Amazon RDS (Relational Database Service)
+
+Amazon RDS enables you to create and manage relational databases in the cloud without the operational burden of traditional database management. You can focus on the tasks that differentiate your application, instead of infrastructure-related tasks such as provisioning, patching, scaling, and restoring.  Amazon RDS supports most of the popular relational database management systems, ranging from commercial options, open source options, and even an AWS-specific option. Here are the supported Amazon RDS engines. 
+ * **Commercial:** Oracle, SQL Server
+ * **Open Source:** MySQL, PostgreSQL, MariaDB
+ * **Cloud Native:** Amazon Aurora
+
