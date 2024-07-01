@@ -164,7 +164,7 @@ Below you can find additional resources for learning about Amazon DynamoDB:[Intr
 
 
 
-Choosing the Right AWS Database Services
+# Choosing the Right AWS Database Services
 
 AWS has a variety of different database options for different use cases. Use the table below to get a quick look at the AWS database portfolio.  
 
