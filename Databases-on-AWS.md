@@ -113,5 +113,30 @@ The DB instance you choose affects how much processing power and memory it has. 
 
 ![DB Storage](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/DBStorage.png)
 
+# Amazon RDS in an Amazon Virtual Private Cloud
+
+When you create a DB instance, you select the Amazon Virtual Private Cloud (VPC) that your databases will live in. Then, you select the subnets that you want the DB instances to be placed in. This is referred to as a DB subnet group. To create a DB subnet group, you specify:
+ * The Availability Zones (AZs) that include the subnets you want to add
+ * The subnets in that AZ where your DB instance are placed
+
+The subnets you add should be private so they don’t have a route to the internet gateway. This ensures your DB instance, and the cat data inside of it, can only be reached by the app backend.  Access to the DB instance can be further restricted by using network access control lists (ACLs) and security groups. With these firewalls, you can control, at a granular level, what type of traffic you want to allow into your database.  Using these controls provide layers of security for your infrastructure. It reinforces that only the backend instances have access to the database.
+
+# Use AWS Identity and Access Management (IAM) Policies to Secure Amazon RDS
+
+Network ACLs and security groups allow you to dictate the flow of traffic. If you want to restrict what actions and resources your employees can access, you can use IAM policies.
+
+# Back Up Your Data
+You don’t want to lose any of that precious cat information. To take regular backups of your RDS instance, you can use: 
+ * Automatic backups
+ * Manual snapshots
+
+# Automatic Backups 
+
+Automated backups are turned on by default. This backs up your entire DB instance (not just individual databases on the instance), and your transaction logs. When you create your DB instance, you set a backup window that is the period of time that automatic backups occur. Typically, you want to set these windows during a time when your database experiences little activity because it can cause increased latency and downtime.  
+
+You can retain your automated backups between 0 and 35 days. You might ask yourself, “Why set automated backups for 0 days?” The 0 days setting actually disables automatic backups from happening. Keep in mind that if you set it to 0, it will also delete all existing automated backups. This is not ideal, as the benefit of having automated backups is having the ability to do point-in-time recovery.    
+
+
+
 
 
