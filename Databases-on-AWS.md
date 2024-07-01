@@ -104,4 +104,6 @@ Just like the databases that you would build and manage yourself, _**Amazon RDS 
  * **Memory Optimized**: which are optimized for memory-intensive applications
  * **Burstable Performance**: which provides a baseline performance level, with the ability to burst to full CPU usage.
 
+![DB Instance Size](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/DBInstance.png)
+
 
