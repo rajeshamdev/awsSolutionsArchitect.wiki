@@ -180,4 +180,4 @@ AWS has a variety of different database options for different use cases. Use the
 | Ledger | Systems of record, supply chain, registrations, banking transactions | Amazon QLDB|
 
 
-
+[AWS: AWS Database Blog](https://aws.amazon.com/blogs/database/?nc=sn&loc=4)
