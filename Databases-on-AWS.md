@@ -139,4 +139,19 @@ You can retain your automated backups between 0 and 35 days. You might ask yours
 
 
 
+# DB Options on AWS
+
+* **Amazon RDS** and relational databases, and that was the default option for businesses for a long time. RDS option charges per hour of instance run time, so we will get charged for the running instances regardless of whether we're using it or not. 
+
+* **Amazon DynamoDB** is a NoSQL database that is great for storing key value pairs or document data. This service works great at a massive scale and provides millisecond latency. It also charges based on the usage of the table and the amount of data that you are reading from the table, not by the hour or by the second. This is a better option for our simple employee lookup table.
+
+* **Amazon DocumentDB**: It's great for content management, catalogs, or user profiles.
+
+* **Amazon Neptune:**  a graph database engineered for social networking and recommendation engines, but it's also good for use cases like fraud detection
+
+* **Amazon QLDB, or Quantum Ledger Databas**  supply chain that you have to track with assurances that nothing is lost, or you have a banking system or financial records that require 100% immutability. What you really need is an immutable ledger, It's an immutable system of record where any entry can never be removed, and therefore is great for industries that need to be audited for regulatory and compliance reasons. 
+
+
+
+
 
