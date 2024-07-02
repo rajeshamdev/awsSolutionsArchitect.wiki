@@ -270,6 +270,14 @@ User authentication | ✔ |  
 
 
 
+[AWS: Elastic Load Balancer product comparison](https://aws.amazon.com/elasticloadbalancing/features/#Product_comparisons)
+
+[AWS: AWS Certificate Manager](https://aws.amazon.com/certificate-manager/)
+
+[AWS: Authenticate users using an Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/listener-authenticate-users.html)
+
+[AWS: How AWS WAF works](https://docs.aws.amazon.com/waf/latest/developerguide/how-aws-waf-works.html)
+
 
 
 
