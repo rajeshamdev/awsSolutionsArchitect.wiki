@@ -396,6 +396,15 @@ Deciding when to add and remove instances based on CloudWatch alarms may seem li
 
 If your application scales based on average CPU utilization, average network utilization (in or out), or based on request count, then this scaling policy type is the one to use. All you need to provide is the target value to track and it automatically creates the required CloudWatch alarms.
 
+[AWS: Amazon EC2 Auto Scaling ](https://aws.amazon.com/ec2/autoscaling/)
 
+[AWS: Amazon EC2 Auto Scaling FAQs ](https://aws.amazon.com/ec2/autoscaling/faqs/)
 
+[AWS: Setting capacity limits for your Auto Scaling Group ](https://docs.aws.amazon.com/autoscaling/ec2/userguide/asg-capacity-limits.html)
+
+[AWS: Step and simple scaling policies for Amazon EC2 Auto Scaling ](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scaling-simple-step.html)
+
+[AWS: Target tracking scaling policies for Amazon EC2 Auto Scaling ](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scaling-target-tracking.html)
+
+[AWS: Creating an Auto Scaling Group using a launch template](https://docs.aws.amazon.com/autoscaling/ec2/userguide/create-asg-launch-template.html)
 
