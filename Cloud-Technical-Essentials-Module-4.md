@@ -175,10 +175,7 @@ Taking the time to define an appropriate health check is critical. Only verifyin
 
 For example, the employee directory application depends on a database, and S3. The health check should validate all of those elements. One way to do that would be to create a monitoring webpage like “/monitor” that will make a call to the database to ensure it can connect and get data, and make a call to S3. Then, you point the health check on the load balancer to the “/monitor” page.
 
-
-IMAGE
-
-
+![Monitor URI](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/HealthCheckURI.png)
 
 After determining the availability of a new EC2 instance, the load balancer starts sending traffic to it. If ELB determines that an EC2 instance is no longer working, it stops sending traffic to it and lets EC2 Auto Scaling know. EC2 Auto Scaling’s responsibility is to remove it from the group and replace it with a new EC2 instance. Traffic only sends to the new instance if it passes the health check.
 
@@ -191,10 +188,7 @@ In the case of a scale down action that EC2 Auto Scaling needs to take due to a 
 
 The ELB service is made up of three main components.
 
-
-IMAGE
-
-
+![ELB Components](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/ELBComponents.png)
 
 * **Listeners:** The client connects to the listener. This is often referred to as client-side. To define a listener, a port must be provided as well as the protocol, depending on the load balancer type. There can be many listeners for a single load balancer.
 
