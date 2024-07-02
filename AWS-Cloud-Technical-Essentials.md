@@ -4,4 +4,4 @@
 
 [Module-3: AWS Storage and Databases](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/Cloud-Technical-Essentials-Module-3)
 
-[Module-4: Monitoring and Optimization](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/Cloud-Technical-Essentials-Module-3)
+[Module-4: Monitoring and Optimization](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/Cloud-Technical-Essentials-Module-4)
