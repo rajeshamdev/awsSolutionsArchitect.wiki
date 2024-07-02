@@ -255,6 +255,21 @@ Selecting between the ELB service types is done by determining which feature is 
 
 
 
+Feature | Application Load Balancer | Network Load Balancer
+--- | --- | ---
+Protocols | HTTP, HTTPS | TCP, UDP, TLS
+Connection draining (deregistration delay) | ✔ |  
+IP addresses as targets | ✔ | ✔
+Static IP and Elastic IP address |   | ✔
+Preserve Source IP address |   | ✔
+Routing based on Source IP address, path, host, HTTP headers, HTTP method, and query string | ✔ |  
+Redirects | ✔ |  
+Fixed response | ✔ |  
+User authentication | ✔ |  
+
+
+
+
 
 
 
