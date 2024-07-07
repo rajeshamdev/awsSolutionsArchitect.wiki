@@ -1,5 +1,6 @@
 1. [Create new repo using git cmd line](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/git-new-repo-create)
 1. [Cloud Technical Essentials](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/AWS-Cloud-Technical-Essentials)
+1. [Architecting Solutions on AWS](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/Architecting-Solutions-on-AWS)
 
 
 [Best practices for organizing larger serverless applications](https://aws.amazon.com/blogs/compute/best-practices-for-organizing-larger-serverless-applications/)
