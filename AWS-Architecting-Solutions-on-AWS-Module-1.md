@@ -14,12 +14,13 @@ For examples from the AWS Architecture Center, see
 
 As a solutions architect or cloud consultant, you might be asked to perform an AWS Well-Architected review in the future. For more information about the AWS Well-Architected Framework, see  [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
 
-**Compute on AWS**
+
+# Compute on AWS
 
 When you consider what compute service to use for a specific use case, you should ensure that you are current on any new AWS service or feature releases. To review a high-level overview of the different AWS compute services AWS, see 
 [Compute on AWS - Compute for any workload](https://aws.amazon.com/products/compute/). 
 
-**AWS Lambda**
+## AWS Lambda
 
 Lambda is a compute service that provides serverless compute functions that run in response to events or triggers. When an event or trigger is detected, a Lambda function is spun up in its own secure and isolated runtime environment, which is called an execution environment. Lambda functions can run for up to 15 minutes. Any processes that need longer than 15 minutes to run should use other compute services on AWS for hosting. Each execution environment stays active for a period of time, and then it shuts down on its own. 
 
@@ -50,7 +51,7 @@ For a list of technical tutorials that use Lambda:[AWS Lambda - Workshops & Tuto
 
 
 
-**Amazon API Gateway**
+## Amazon API Gateway
 
 API Gateway is a fully managed service that makes it easier for developers to create, publish, maintain, monitor, and secure APIs at any scale. APIs act as the front door for applications, so that the applications can access data, business logic, or functionality from your backend services. By using API Gateway, you can create RESTful APIs and WebSocket APIs that enable real-time two-way communication applications. API Gateway supports containerized and serverless workloads, as well as web applications.
 
@@ -61,7 +62,7 @@ For more information about Amazon API Gateway: [Amazon API Gateway ](https://aws
 API Gateway FAQs: [Amazon API Gateway FAQs](https://aws.amazon.com/api-gateway/faqs/).
 
 
-**Amazon EC2**
+## Amazon EC2
 
 Amazon EC2 is a service that provides resizable compute capacity in the cloud, which means that it provides virtual machines in the cloud. Amazon EC2 is a flexible service that offers multiple instance types, sizes, and pricing models to meet specific requirements. Because you can choose your operating system and configurations for your instance, you can configure Amazon EC2 to work with virtually any workload.
 
@@ -75,7 +76,7 @@ FAQs: [Amazon EC2 FAQs](https://aws.amazon.com/ec2/faqs/).
 
 
 
-**AWS container services**
+## AWS container services
 
 Container management tools can be divided into three categories:
  * registry,
@@ -85,7 +86,7 @@ Container management tools can be divided into three categories:
 AWS offers services that give you a secure place to store and manage your container images, orchestration that manages when and where your containers run, and flexible compute engines to power your containers. AWS can help manage your containers and their deployments for you, so you don't have to worry about the underlying infrastructure. No matter what you're building, AWS makes it easy and efficient to build with containers.
 
 
-**Amazon ECS**
+## Amazon ECS
 
 Amazon Elastic Container Service (Amazon ECS) is a fully managed container orchestration service that you can use to deploy, manage, and scale containerized applications. It integrates with the rest of the AWS Cloud to provide a secure and easy-to-use solution for running container workloads in the cloud or on-premises. Key features of Amazon ECS:
 
@@ -96,7 +97,7 @@ Amazon Elastic Container Service (Amazon ECS) is a fully managed container orche
 1. **Autonomous control plane operations:** Amazon ECS is a fully-managed container orchestration service, with AWS configuration and operational best practices built-in—with no control plane, nodes, or add-ons for you to manage. It natively integrates with both AWS and third-party tools to make it easier for teams to focus on building the applications, not the environment.
 
 
-**Amazon EKS**
+## Amazon EKS
 
 Amazon Elastic Kubernetes Service (Amazon EKS) is a managed service that you can use to run Kubernetes on AWS without needing to install, operate, and maintain your own Kubernetes control plane or nodes. Kubernetes is an open-source system for automating the deployment, scaling, and management of containerized applications. Amazon EKS offers the following features:
 
@@ -115,7 +116,7 @@ It runs up-to-date versions of Kubernetes, so you can use all of the existing pl
 Applications that run on Amazon EKS are fully compatible with applications that run on any standard Kubernetes environment — it doesn’t matter whether they run in on-premises data centers or public clouds. This means that you can migrate any standard Kubernetes application to Amazon EKS with virtually no code modification.
 
 
-**AWS Fargate**
+## AWS Fargate
 
 AWS Fargate is a technology that you can use with Amazon ECS to run containers without managing servers or clusters of EC2 instances. AWS Fargate reduces your need to provision, configure, or scale clusters of virtual machines to run containers. Thus, it also minimizes your need to choose server types, decide when to scale your clusters, or optimize cluster packing.
 
