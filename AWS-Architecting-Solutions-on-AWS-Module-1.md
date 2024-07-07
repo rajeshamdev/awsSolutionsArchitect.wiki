@@ -74,6 +74,7 @@ To gain a deeper understanding of Amazon EC2: [What is Amazon EC2?](https://docs
 FAQs: [Amazon EC2 FAQs](https://aws.amazon.com/ec2/faqs/).
 
 
+
 **AWS container services**
 
 Container management tools can be divided into three categories:
@@ -82,6 +83,7 @@ Container management tools can be divided into three categories:
  * compute
 
 AWS offers services that give you a secure place to store and manage your container images, orchestration that manages when and where your containers run, and flexible compute engines to power your containers. AWS can help manage your containers and their deployments for you, so you don't have to worry about the underlying infrastructure. No matter what you're building, AWS makes it easy and efficient to build with containers.
+
 
 **Amazon ECS**
 
@@ -93,6 +95,7 @@ Amazon Elastic Container Service (Amazon ECS) is a fully managed container orche
 
 1. **Autonomous control plane operations:** Amazon ECS is a fully-managed container orchestration service, with AWS configuration and operational best practices built-in—with no control plane, nodes, or add-ons for you to manage. It natively integrates with both AWS and third-party tools to make it easier for teams to focus on building the applications, not the environment.
 
+
 **Amazon EKS**
 
 Amazon Elastic Kubernetes Service (Amazon EKS) is a managed service that you can use to run Kubernetes on AWS without needing to install, operate, and maintain your own Kubernetes control plane or nodes. Kubernetes is an open-source system for automating the deployment, scaling, and management of containerized applications. Amazon EKS offers the following features:
@@ -102,38 +105,31 @@ It runs and scales the Kubernetes control plane across multiple AWS Availability
 It also automatically scales control plane instances based on load, detects and replaces unhealthy control plane instances, and provides automated version updates and patching for them.
 
 It is integrated with many AWS services to provide scalability and security for your applications, including the following capabilities:
-
-Amazon Elastic Container Registry (Amazon ECR for container images).
-
-Elastic Load Balancing for load distribution.
-
-AWS Identity and Access Management (IAM) for authentication.
-
-Amazon Virtual Private Cloud (VPC) for isolation.
+ * Amazon Elastic Container Registry (Amazon ECR for container images)
+ * Elastic Load Balancing for load distribution
+ * AWS Identity and Access Management (IAM) for authentication
+ * Amazon Virtual Private Cloud (VPC) for isolation.
 
 It runs up-to-date versions of Kubernetes, so you can use all of the existing plugins and tooling from the Kubernetes community. 
 
-Applications that run on Amazon EKS are fully compatible with applications that run on any standard Kubernetes environment—it doesn’t matter whether they run in on-premises data centers or public clouds. This means that you can migrate any standard Kubernetes application to Amazon EKS with virtually no code modification.
+Applications that run on Amazon EKS are fully compatible with applications that run on any standard Kubernetes environment — it doesn’t matter whether they run in on-premises data centers or public clouds. This means that you can migrate any standard Kubernetes application to Amazon EKS with virtually no code modification.
 
-AWS Fargate
+
+**AWS Fargate**
+
 AWS Fargate is a technology that you can use with Amazon ECS to run containers without managing servers or clusters of EC2 instances. AWS Fargate reduces your need to provision, configure, or scale clusters of virtual machines to run containers. Thus, it also minimizes your need to choose server types, decide when to scale your clusters, or optimize cluster packing.
 
 When you run your tasks and services with the Fargate launch type, you package your application in containers, specify the CPU and memory requirements, define networking and IAM policies, and launch the application. Each Fargate task has its own isolation boundary and doesn’t share the underlying kernel, CPU resources, memory resources, or elastic network interface with another task.
 
 With Amazon ECS on AWS Fargate capacity providers, you can use both Fargate and Fargate Spot capacity with your Amazon ECS tasks. With Fargate Spot, you can run interruption-tolerant Amazon ECS tasks at a discounted rate, compared to the Fargate price. Fargate Spot runs tasks on spare compute capacity. When AWS needs the capacity back, your tasks will be interrupted with a 2-minute warning notice.
 
-To learn more about Amazon EKS, see the 
-[Amazon EKS User Guide](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)
-.
+To learn more about Amazon EKS: [Amazon EKS User Guide](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html).
 
-To learn more about AWS container services, see 
-[Containers on AWS.](https://aws.amazon.com/containers/services/)
+To learn more about AWS container services: [Containers on AWS.](https://aws.amazon.com/containers/services/)
 
-To learn more about AWS Fargate, see 
-[Amazon ECS on AWS Fargate.](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html)
+To learn more about AWS Fargate: [Amazon ECS on AWS Fargate.](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html)
 
-For hands-on tutorials using Amazon ECS, see 
-[Amazon ECS Workshop.](https://ecsworkshop.com/)
+For hands-on tutorials using Amazon ECS: [Amazon ECS Workshop.](https://ecsworkshop.com/)
 
 
 
