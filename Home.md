@@ -5,3 +5,5 @@
 [Best practices for organizing larger serverless applications](https://aws.amazon.com/blogs/compute/best-practices-for-organizing-larger-serverless-applications/)
 
 [AWS Architecture Center](https://aws.amazon.com/blogs/architecture/redesigned-architecture-center/)
+
+[AWS Architecture Icons](https://aws.amazon.com/architecture/icons/)
