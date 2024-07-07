@@ -42,7 +42,7 @@ To gain a deeper understanding of Lambda: [AWS Lambda FAQs](https://aws.amazon.c
 
 To learn more about Lambda:  [AWS Lambda Developer Guide](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) or the [AWS Lambda Operator Guide](https://docs.aws.amazon.com/lambda/latest/operatorguide/intro.html).
 
-To learn more about architecting and best practices for Lambda: [Architecture and Best Practices (https://docs.aws.amazon.com/lambda/latest/operatorguide/architecture-best-practice.html).
+To learn more about architecting and best practices for Lambda: [Architecture and Best Practices](https://docs.aws.amazon.com/lambda/latest/operatorguide/architecture-best-practice.html).
 
 For a list of technical talks that cover Lambda: [AWS Lambda - Technical Talks](https://aws.amazon.com/lambda/resources/webinars-and-talks/).
 
