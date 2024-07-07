@@ -13,3 +13,8 @@ For examples from the AWS Architecture Center, see
 **AWS Well-Architected Framework**
 
 As a solutions architect or cloud consultant, you might be asked to perform an AWS Well-Architected review in the future. For more information about the AWS Well-Architected Framework, see  [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
+
+**AWS Compute**
+
+[AWS Compute](https://aws.amazon.com/products/compute)
+
