@@ -1,1 +1,1 @@
-[Coming up](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/AWS-Architecting-Solutions-on-AWS-Module-1)
+[Module-1: Designing a serverless web backend on AWS](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/AWS-Architecting-Solutions-on-AWS-Module-1)
