@@ -280,23 +280,6 @@ For a tutorial on how to set up an Amazon SNS topic: [Getting started with Amazo
 
 
 
-
-
-# Design a web backend solution for a travel website
-
-You are a solutions architect who is working with a customer, a startup travel company, to design solutions on AWS to meet their business needs. The startup has a travel website that helps users search for deals on flights and hotels based on data that the user inputs on the website. Currently, the code for the startup’s application has been written and they want to host a web backend for one of their APIs, which is used for making queries against their data. This web backend must accept requests from external clients that make HTTPS calls. The clients will make GET requests from the frontend. These requests will require complex Structured Query Language (SQL) queries against the data. The customer plans to use a relational database, such as MySQL, to store this data. This customer also wants to use serverless technologies when possible.
-
-Write a few paragraphs that answer the following questions:
-
-What components are needed to host a web backend on AWS? (For example: compute service, database service, or others. )
-
-What AWS services would you consider using to build this solution?
-
-What follow-up questions would you ask this customer to get more information about their requirements so that you could better determine which services to choose? 
-
-
-
-
 # Decoupling Solutions on AWS
 
 A loosely coupled architecture minimizes the bottlenecks caused by synchronous communication, latency, and I/O operations. `Amazon Simple Queue Service (Amazon SQS) and AWS Lambda are often used to implement asynchronous communication` between different services. You should consider using this pattern if you have the following requirements:
@@ -333,6 +316,20 @@ When you [create](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDe
 When you consume messages from a queue by using short polling, Amazon SQS samples a subset of its servers (based on a weighted random distribution) and returns messages from only those servers. Thus, a particular ReceiveMessage request might not return all of your messages. However, if you have fewer than 1,000 messages in your queue, a subsequent request will return your messages. If you keep consuming from your queues, Amazon SQS samples all of its servers, and you receive all of your messages.
 
 The following diagram shows the short-polling behavior of messages returned from a standard queue after one of your system components makes a receive request. Amazon SQS samples several of its servers (in gray) and returns messages A, C, D, and B from these servers. Message E isn't returned for this request, but it's returned for a subsequent request.
+
+
+
+
+
+# Design a web backend solution for a travel website
+
+You are a solutions architect who is working with a customer, a startup travel company, to design solutions on AWS to meet their business needs. The startup has a travel website that helps users search for deals on flights and hotels based on data that the user inputs on the website. Currently, the code for the startup’s application has been written and they want to host a web backend for one of their APIs, which is used for making queries against their data. This web backend must accept requests from external clients that make HTTPS calls. The clients will make GET requests from the frontend. These requests will require complex Structured Query Language (SQL) queries against the data. The customer plans to use a relational database, such as MySQL, to store this data. This customer also wants to use serverless technologies when possible.
+
+Write a few paragraphs that answer the following questions:
+1. What components are needed to host a web backend on AWS? (For example: compute service, database service, or others)
+1. What AWS services would you consider using to build this solution?
+1. What follow-up questions would you ask this customer to get more information about their requirements so that you could better determine which services to choose? 
+
 
 
 
