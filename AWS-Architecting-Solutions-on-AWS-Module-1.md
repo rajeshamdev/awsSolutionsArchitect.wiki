@@ -422,6 +422,6 @@ Write a few paragraphs that answer the following questions:
 1. What follow-up questions would you ask this customer to get more information about their requirements so that you could better determine which services to choose? 
 
 
-
+![ABC](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/Exercise1_ArchitectingSolutions.html)
 
 
