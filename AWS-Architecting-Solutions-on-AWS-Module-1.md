@@ -352,7 +352,7 @@ A benefit of using DAX is that you don’t need to modify the application logic 
 
 DAX is designed to run within an Amazon Virtual Private Cloud (Amazon VPC) environment. Amazon VPC defines a virtual network that closely resembles a traditional data center. With a VPC, you have control over its IP address range, subnets, routing tables, network gateways, and security settings. You can launch a DAX cluster in your virtual network, and control access to the cluster by using Amazon VPC security groups.
 
-DAX Image
+![DAX Image](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/DynamoDAX.png)
 
 
 
@@ -375,9 +375,7 @@ The state machine generates a visualization of average cost and speed for each p
 
 For example, the following diagram shows results for two CPU-intensive functions, which become both cheaper and faster with more power.
 
-
-
-IMAGE
+![powertools](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/powerTuning.png)
 
 
 
