@@ -319,6 +319,24 @@ The following diagram shows the short-polling behavior of messages returned from
 
 ![SQS](https://github.com/rajeshamdev/awsSolutionsArchitect/blob/main/images/SQS.png)
 
+When the wait time for the ReceiveMessage API action is greater than 0, long polling is in effect. The maximum long polling wait time is 20 seconds. Long polling helps reduce the cost of using Amazon SQS by reducing the number of empty responses (when there are no messages available for a ReceiveMessage request) and false empty responses (when messages are available, but aren't included in a response).
+
+For information about enabling long polling for a new or existing queue using the Amazon SQS console: [Configuring queue parameters (console)](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-queue-parameters.html)
+
+For best practices: [Setting up long polling](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/working-with-messages.html#setting-up-long-polling)
+
+**Long polling offers the following benefits:**
+ * Reduces empty responses by letting Amazon SQS wait until a message is available in a queue before it sends a response. Unless the connection times out, the response to the ReceiveMessage request contains at least one of the available messages, up to the maximum number of messages specified in the ReceiveMessage action. In rare cases, you might receive empty responses even when a queue still contains messages, especially if you specify a low value for the ReceiveMessageWaitTimeSeconds parameter
+
+* Reduces false empty responses by querying all—instead of a subset of—Amazon SQS servers
+
+* Returns messages as soon as they become available.
+
+More information about Amazon SQS: [What is Amazon Simple Queue Service?](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html) OR 
+[Amazon SQS FAQs](https://aws.amazon.com/sqs/faqs/).
+
+For a tutorial about setting up Amazon SQS to invoke Lambda functions:[Using AWS Lambda with Amazon SQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html)
+
 
 
 # Design a web backend solution for a travel website
