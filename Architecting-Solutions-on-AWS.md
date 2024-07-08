@@ -5,3 +5,6 @@
 [Module-3: Designing hybrid solutions for container based workloads on AWS](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/AWS-Architecting-Solutions-on-AWS-Module-3)
 
 [Module-4: Designing a solution following account governance and management best practices](https://github.com/rajeshamdev/awsSolutionsArchitect/wiki/AWS-Architecting-Solutions-on-AWS-Module-4)
+
+
+[Aurora under the hood](https://aws.amazon.com/blogs/database/amazon-aurora-under-the-hood-quorum-and-correlated-failure/)
