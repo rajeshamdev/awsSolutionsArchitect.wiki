@@ -335,7 +335,7 @@ For best practices: [Setting up long polling](https://docs.aws.amazon.com/AWSSim
 More information about Amazon SQS: [What is Amazon Simple Queue Service?](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html) OR 
 [Amazon SQS FAQs](https://aws.amazon.com/sqs/faqs/).
 
-For a tutorial about setting up Amazon SQS to invoke Lambda functions:[Using AWS Lambda with Amazon SQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html)
+For a tutorial about setting up Amazon SQS to invoke Lambda functions: [Using AWS Lambda with Amazon SQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html)
 
 
 
