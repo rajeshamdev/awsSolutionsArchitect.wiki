@@ -293,3 +293,47 @@ What components are needed to host a web backend on AWS? (For example: compute s
 What AWS services would you consider using to build this solution?
 
 What follow-up questions would you ask this customer to get more information about their requirements so that you could better determine which services to choose? 
+
+
+
+
+# Decoupling Solutions on AWS
+
+A loosely coupled architecture minimizes the bottlenecks caused by synchronous communication, latency, and I/O operations. `Amazon Simple Queue Service (Amazon SQS) and AWS Lambda are often used to implement asynchronous communication` between different services. You should consider using this pattern if you have the following requirements:
+ * You want to create loosely coupled architecture
+ * All operations don’t need to be completed in a single transaction, and some operations can be asynchronous
+ * The downstream system can’t handle the incoming transactions per second (TPS) rate. The messages can be written to the queue and processed based on the availability of resources
+
+
+A disadvantage of this pattern is that the actions of business transactions are synchronous. Even though the calling system receives a response, some part of the transaction might still continue to be processed by downstream systems.
+
+For more information: [Patterns for integrating microservices](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-integrating-microservices/integrating-patterns.html).
+
+## Building storage-first applications
+
+Building a storage-first application can help an application be more reliable when working with events. You can read more about this topic in the blog post [Building storage-first serverless applications with HTTP APIs service integrations](https://aws.amazon.com/blogs/compute/building-storage-first-applications-with-http-apis-service-integrations/).
+
+## Amazon SQS
+
+Amazon SQS is a fully managed, message queuing service that you can use to decouple and scale microservices, distributed systems, and serverless applications. Amazon SQS reduces the complexity and overhead associated with managing and operating message-oriented middleware, so developers can focus on differentiating work. By using Amazon SQS, you can send, store, and receive messages between software components at virtually any volume, without losing messages or requiring other services to be available.
+
+When you [create](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-create-queue.html) or 
+[edit](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-edit-queue.html) a queue, you can configure the following parameters:
+ * `Visibility timeout`: The length of time that a message received from a queue (by one consumer) won't be visible to the other message consumers
+ * `Message retention period`: The amount of time that Amazon SQS retains messages that remain in the queue. By default, the queue retains messages for 4 days. You can configure a queue to retain messages for up to 14 days
+ * `Delivery delay`: The amount of time that Amazon SQS will delay before it delivers a message that is added to the queue. For more information: [Amazon SQS delay queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-delay-queues.html)
+ * `Maximum message size`: The maximum message size for the queue
+ * `Receive message wait time`: The maximum amount of time that Amazon SQS waits for messages to become available after the queue gets a receive request
+ * `Enable content-based deduplication`: Amazon SQS can automatically create deduplication IDs based on the body of the message
+ * `Enable high throughput FIFO`: This feature enables high throughput for messages in the queue. Choosing this option changes the related options (deduplication scope and FIFO throughput limit) to the required settings for enabling high throughput for FIFO queues
+ * `Redrive allow policy`: This policy defines which source queues can use this queue as the dead-letter queue. 
+
+## Short polling compared to long polling
+
+When you consume messages from a queue by using short polling, Amazon SQS samples a subset of its servers (based on a weighted random distribution) and returns messages from only those servers. Thus, a particular ReceiveMessage request might not return all of your messages. However, if you have fewer than 1,000 messages in your queue, a subsequent request will return your messages. If you keep consuming from your queues, Amazon SQS samples all of its servers, and you receive all of your messages.
+
+The following diagram shows the short-polling behavior of messages returned from a standard queue after one of your system components makes a receive request. Amazon SQS samples several of its servers (in gray) and returns messages A, C, D, and B from these servers. Message E isn't returned for this request, but it's returned for a subsequent request.
+
+
+
+
