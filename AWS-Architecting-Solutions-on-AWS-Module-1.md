@@ -197,19 +197,15 @@ For hands-on learning with Amazon DynamoDB: [Hands-on labs for DynamoDB](https:/
 
 ## Amazon DynamoDB Streams
 
-DynamoDB Streams captures a time-ordered sequence of item-level modifications in any DynamoDB table, and stores this information in a log for up to 24 hours. Applications can access this log and view the data items as they appeared, before and after they were modified, in near-real time.Encryption at rest encrypts the data in DynamoDB streams.DynamoDB Streams helps ensure the following:
+DynamoDB Streams captures a time-ordered sequence of item-level modifications in any DynamoDB table, and stores this information in a log for up to 24 hours. Applications can access this log and view the data items as they appeared, before and after they were modified, in near-real time. Encryption at rest encrypts the data in DynamoDB streams. DynamoDB Streams helps ensure the following:
+ * Each stream record appears exactly one time in the stream
+ * For each item that is modified in a DynamoDB table, the stream records appear in the same sequence as the actual modifications to the item.
 
-Each stream record appears exactly one time in the stream.
+DynamoDB Streams writes stream records in near-real time so that you can build applications that consume these streams and take action based on the contents. You can enable a stream on a new table when you create it by using the AWS Command Line Interface (AWS CLI) or one of the AWS SDKs. You can also enable or disable a stream on an existing table, or change the settings of a stream. DynamoDB Streams operates asynchronously, so table performance isn’t affected if you enable a stream. All data in DynamoDB Streams is subject to a 24-hour lifetime. You can retrieve and analyze the last 24 hours of activity for any given table. However, data that is older than 24 hours is susceptible to trimming (removal) at any moment.
 
-For each item that is modified in a DynamoDB table, the stream records appear in the same sequence as the actual modifications to the item.
+More information about Amazon DynamoDB Streams: [Change data capture for DynamoDB Streams](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.html)
 
-DynamoDB Streams writes stream records in near-real time so that you can build applications that consume these streams and take action based on the contents.You can enable a stream on a new table when you create it by using the AWS Command Line Interface (AWS CLI) or one of the AWS SDKs. You can also enable or disable a stream on an existing table, or change the settings of a stream. DynamoDB Streams operates asynchronously, so table performance isn’t affected if you enable a stream.All data in DynamoDB Streams is subject to a 24-hour lifetime. You can retrieve and analyze the last 24 hours of activity for any given table. However, data that is older than 24 hours is susceptible to trimming (removal) at any moment.
-
-For more information about Amazon DynamoDB Streams, see 
-[Change data capture for DynamoDB Streams.](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.html)
-
-For a tutorial about how to process DynamoDB streams with an AWS Lambda function, see 
-[Tutorial: Process new items with DynamoDB Streams and Lambda](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.Lambda.Tutorial.html)
+Tutorial to process DynamoDB streams with an AWS Lambda function: [Tutorial: Process new items with DynamoDB Streams and Lambda](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.Lambda.Tutorial.html)
 
 
 # Event-Driven Architectures on AWS
