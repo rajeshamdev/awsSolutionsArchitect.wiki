@@ -165,15 +165,14 @@ Key features:
 
 ## Archive
 
-### Amazon S3 Glacier
 
 The [Amazon S3 Glacier storage classes](https://aws.amazon.com/s3/storage-classes/glacier/) are purpose-built for data archiving, and are designed to provide you with the highest performance, the most retrieval flexibility, and the lowest cost archive storage in the cloud. You can choose from three archive storage classes optimized for different access patterns and storage duration.
 
-1. **For archive data that needs immediate access, such as medical images, news media assets, or genomics data, choose the S3 Glacier Instant Retrieval storage class**, an archive storage class that delivers the lowest cost storage with milliseconds retrieval.
+1. **S3 Glacier Instant Retrieval** storage class: For archive data that needs immediate access, such as medical images, news media assets, or genomics data. This is an archive storage class that delivers the lowest cost storage with milliseconds retrieval.
 
-1. For archive data that does not require immediate access but needs the flexibility to retrieve large sets of data at no cost, such as backup or disaster recovery use cases, choose S3 Glacier Flexible Retrieval (formerly S3 Glacier), with retrieval in minutes or free bulk retrievals in 5—12 hours.
+1. **S3 Glacier Flexible Retrieval**: For archive data that does not require immediate access but needs the flexibility to retrieve large sets of data at no cost, such as backup or disaster recovery use cases, with retrieval in minutes or free bulk retrievals in 5—12 hours.
 
-1. To save even more on long-lived archive storage such as compliance archives and digital media preservation, choose S3 Glacier Deep Archive, the lowest cost storage in the cloud with data retrieval from 12—48 hours.
+1.** S3 Glacier Deep Archive**: To save even more on long-lived archive storage such as compliance archives and digital media preservation, the lowest cost storage in the cloud with data retrieval from 12—48 hours.
 
 ### Amazon S3 Glacier Instant Retrieval
 
@@ -212,17 +211,20 @@ Key features:
  * S3 PUT API for direct uploads to S3 Glacier Deep Archive, and S3 Lifecycle management for automatic migration of objects
 
 
-S3 on Outposts
-S3 Outposts
-Amazon S3 on Outposts delivers object storage to your on-premises AWS Outposts environment. Using the S3 APIs and features available in AWS Regions today, S3 on Outposts makes it easy to store and retrieve data on your Outpost, as well as secure the data, control access, tag, and report on it. S3 on Outposts provides a single Amazon S3 storage class, named 'OUTPOSTS', which uses the S3 APIs, and is designed to durably and redundantly store data across multiple devices and servers on your Outposts. The S3 Outposts storage class is ideal for workloads with local data residency requirements, and to satisfy demanding performance needs by keeping data close to on-premises applications.
-Key features:
+## S3 on Outposts
 
-S3 Object compatibility and bucket management through the S3 SDK
-Designed to durably and redundantly store data on your Outposts
-Encryption using SSE-S3 and SSE-C
-Authentication and authorization using IAM, and S3 Access Points
-Transfer data to AWS Regions using AWS DataSync
-S3 Lifecycle expiration actions
+### S3 Outposts
+
+Amazon S3 on Outposts delivers object storage to your on-premises AWS Outposts environment. Using the S3 APIs and features available in AWS Regions today, S3 on Outposts makes it easy to store and retrieve data on your Outpost, as well as secure the data, control access, tag, and report on it. S3 on Outposts provides a single Amazon S3 storage class, named 'OUTPOSTS', which uses the S3 APIs, and is designed to durably and redundantly store data across multiple devices and servers on your Outposts. The S3 Outposts storage class is ideal for workloads with local data residency requirements, and to satisfy demanding performance needs by keeping data close to on-premises applications.
+
+Key features:
+ * S3 Object compatibility and bucket management through the S3 SDK
+ * Designed to durably and redundantly store data on your Outposts
+ * Encryption using SSE-S3 and SSE-C
+ * Authentication and authorization using IAM, and S3 Access Points
+ * Transfer data to AWS Regions using AWS DataSync
+ * S3 Lifecycle expiration actions
+
 
 
 
