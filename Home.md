@@ -8,3 +8,5 @@
 [AWS Architecture Center](https://aws.amazon.com/blogs/architecture/redesigned-architecture-center/)
 
 [AWS Architecture Icons](https://aws.amazon.com/architecture/icons/)
+
+[great resource on AWS handson workshop](https://serverlessland.com/learn?type=Workshops)
