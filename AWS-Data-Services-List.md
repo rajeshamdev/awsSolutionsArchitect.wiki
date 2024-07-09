@@ -1,15 +1,17 @@
 # AWS Data Services
 
-In this course, the Morgan and Raf cover some of the AWS data services that can be used for a solution that ingests clickstream data. Clickstream is the term for small events that contain pieces of data that are generated continuously with high speed and volume. Remember, clickstream data is usually data that’s collected by systems (mostly frontends) regarding user interactions with that system. In this week’s scenario, clickstream data will be used to collect information about users’ behaviors when they interact with a restaurant menu. Regardless of whether you are architecting for clickstream data, AWS provides various analytics services that meet your needs for data analytics. Organizations of all sizes and industries can use these services to reinvent their business with data.
+This course covers some of the AWS data services that can be used for a solution that ingests clickstream data. **Clickstream is the term for small events that contain pieces of data generated continuously with high speed and volume**. Clickstream data is usually data collected by systems (mostly frontends) regarding user interactions with that system. Regardless of whether you are architecting for clickstream data, AWS provides various analytics services that meet your needs for data analytics. Organizations of all sizes and industries can use these services to reinvent their business with data.
 
-AWS data services
+## AWS data services
+
 From data movement, data storage, data lakes, big data analytics, log analytics, streaming analytics, business intelligence, and machine learning (ML) to many things in between, AWS offers purpose-built services that provide price performance, scalability, and low costs. 
-[Data Lakes and Analytics on AWS](https://aws.amazon.com/big-data/datalakes-and-analytics/)
- lists all the AWS services that can be used for data analytics, and places the services into four distinct categories. This reading summarizes the most popular services in each category.
+[Data Lakes and Analytics on AWS](https://aws.amazon.com/big-data/datalakes-and-analytics/) lists all the AWS services that can be used for data analytics, and places the services into four distinct categories. This reading summarizes the most popular services in each category.
 
-Data lakes and data storage
-Amazon S3
-Amazon Simple Storage Service (Amazon S3) is an object storage service that offers scalability, data availability, security, and performance. Customers of all sizes and industries can store and protect virtually any amount of data for virtually any use case, such as data lakes, cloud-native applications, and mobile apps. With cost-effective storage classes and easy-to-use management features, you can optimize costs, organize data, and configure fine-tuned access controls to meet specific business, organizational, and compliance requirements.
+## Data lakes and data storage
+
+### Amazon S3
+
+Amazon Simple Storage Service (Amazon S3) is an object storage service that offers scalability, data availability, security, and performance. Customers of all sizes and industries can store and protect virtually any amount of data for any use case, such as data lakes, cloud-native applications, and mobile apps. With cost-effective storage classes and easy-to-use management features, you can optimize costs, organize data, and configure fine-tuned access controls to meet specific business, organizational, and compliance requirements.
 
 
 IMAGE
@@ -21,63 +23,58 @@ IMAGE
 
 The following list details some use cases for Amazon S3:
 
+* **Archive data at the lowest cost:** Move data archives to the Amazon Simple Storage Service Glacier (Amazon S3 Glacier storage classes to lower costs, reduce operational complexities, and gain new insights)
 
-Archive data at the lowest cost: Move data archives to the Amazon Simple Storage Service Glacier (Amazon S3 Glacier storage classes to lower costs, reduce operational complexities, and gain new insights.
+ * **Run cloud-native applications:** Build fast, powerful, mobile and web-based cloud-native applications that scale automatically in a highly available configuration, such as static websites that use the client side for coding.
 
-Run cloud-native applications: Build fast, powerful, mobile and web-based cloud-native applications that scale automatically in a highly available configuration, such as static websites that use the client side for coding.
+ * **Build a data lake:** Run big data analytics, artificial intelligence (AI), machine learning (ML), and high-performance computing (HPC) applications to unlock data insights.
 
-Build a data lake: Run big data analytics, artificial intelligence (AI), machine learning (ML), and high performance computing (HPC) applications to unlock data insights.
+ * **Back up and restore critical data:** Meet Recovery Time Objectives (RTO), Recovery Point Objectives (RPO), and compliance requirements with the robust replication features of Amazon S3.
 
-Back up and restore critical data: Meet Recovery Time Objectives (RTO), Recovery Point Objectives (RPO), and compliance requirements with the robust replication features of Amazon S3.
+For more information: [Amazon S3](https://aws.amazon.com/s3/).
 
-For more information, see 
-[Amazon S3](https://aws.amazon.com/s3/)
-.
+### Amazon S3 Glacier
 
-Amazon S3 Glacier
-Note: Amazon S3 storage classes will have their own dedicated reading later in this week.The Amazon S3 Glacier storage classes are purpose-built for data archiving. They are designed to provide you with high performance, retrieval flexibility, and low-cost archive storage in the cloud. All S3 Glacier storage classes provide virtually unlimited scalability and are designed for 99.999999999 percent (11 nines) of data durability. In addition to low-cost storage, the S3 Glacier storage classes also deliver options for fast access to your archival data.
+The Amazon S3 Glacier storage classes are purpose-built for data archiving. They are designed to provide you with high performance, retrieval flexibility, and low-cost archive storage in the cloud. All S3 Glacier storage classes provide unlimited scalability and are designed for 99.999999999 percent (11 nines) of data durability. In addition to low-cost storage, the S3 Glacier storage classes also deliver options for fast access to your archival data.
 
-For more information, see 
-[Amazon S3 Glacier storage classes](https://aws.amazon.com/s3/storage-classes/glacier/)
-.
+For more information: [Amazon S3 Glacier storage classes](https://aws.amazon.com/s3/storage-classes/glacier/).
 
-AWS Lake Formation
-AWS Lake Formation is a service that you can use to set up a secure data lake in days. A data lake is a centralized, curated, and secured repository that stores all your data, both in its original form and prepared for analysis. You can use a data lake to break down data silos and combine different types of analytics to gain insights and guide better business decisions.
+### AWS Lake Formation
 
-For more information, see 
-[AWS Lake Formation](https://aws.amazon.com/lake-formation/?whats-new-cards.sort-by=item.additionalFields.postDateTime&whats-new-cards.sort-order=desc)
-.
+AWS Lake Formation is a service to set up a secure data lake in days. A data lake is a centralized, curated, and secured repository that stores all your data, both in its original form and prepared for analysis. You can use a data lake to break down data silos and combine different types of analytics to gain insights and guide better business decisions.
 
-Data analytics
-Amazon Athena
-Amazon Athena is an interactive query service that you can use to analyze data in Amazon S3 by using standard Structured Query Language (SQL). Athena is serverless, so you don’t need to manage infrastructure, and you pay only for the queries that you run.
+For more information: [AWS Lake Formation](https://aws.amazon.com/lake-formation/?whats-new-cards.sort-by=item.additionalFields.postDateTime&whats-new-cards.sort-order=desc).
+
+## Data analytics
+
+### Amazon Athena
+
+Amazon Athena is an interactive query service that you can use to analyze data in Amazon S3 by using standard Structured Query Language (SQL). Athena is serverless, so you don’t need to manage infrastructure and you pay only for the queries that you run.
 
 Using Athena is straightforward. You point to your data in Amazon S3, define the schema, and start querying by using standard SQL. Most results are delivered within seconds. With Athena, you don’t need complex extract, transform, and load (ETL) jobs to prepare your data for analysis. Anyone with SQL skills can use Athena to quickly analyze large-scale datasets.
 
-For more information, see 
-[Amazon Athena](https://aws.amazon.com/athena/)
-.
+For more information: [Amazon Athena](https://aws.amazon.com/athena/).
 
-Amazon EMR
+### Amazon EMR
+
 Amazon EMR is a big data solution for petabyte-scale data processing, interactive analytics, and machine learning that use open-source frameworks, such as Apache Spark, Apache Hive, and Presto.
 
-In this course, we didn’t use or explore Amazon EMR for this week’s scenario because the customer was short-staffed, and Amazon EMR requires a learning curve to operate the open-source frameworks that it uses. In fact, Amazon EMR has so many features that we could make an entire 4-week course about it! The following list details some of the use cases for Amazon EMR. (Notice that the third item aligns well with the week’s scenario—Amazon EMR would a good candidate for the task if the customer already had big data knowledge.)
+Amazon EMR requires a learning curve to operate the open-source frameworks that it uses:
+ * Run large-scale data processing and what-if analysis by using statistical algorithms and predictive models to uncover hidden patterns, correlations, market trends, and customer preferences
 
-Run large-scale data processing and what-if analysis by using statistical algorithms and predictive models to uncover hidden patterns, correlations, market trends, and customer preferences.
+ * Extract data from various sources, process it at scale, and make the data available for applications and users
 
-Extract data from various sources, process it at scale, and make the data available for applications and users.
+ * Analyze events from streaming data sources in real time to create long-running, highly available, and fault-tolerant streaming data pipelines
 
-Analyze events from streaming data sources in real time to create long-running, highly available, and fault-tolerant streaming data pipelines.
+ * Analyze data using open-source ML frameworks, such as Apache Spark MLlib, TensorFlow, and Apache MXNet
 
-Analyze data using open-source ML frameworks, such as Apache Spark MLlib, TensorFlow, and Apache MXNet.
+ * Connect to Amazon SageMaker Studio for large-scale model training, analysis, and reporting.
 
-Connect to Amazon SageMaker Studio for large-scale model training, analysis, and reporting.
+For more information: [Amazon EMR](https://aws.amazon.com/emr/?c=a&sec=srv).
 
-For more information, see 
-[Amazon EMR](https://aws.amazon.com/emr/?c=a&sec=srv)
-.
 
-Amazon OpenSearch Service
+### Amazon OpenSearch Service
+
 You can use Amazon OpenSearch Service to perform interactive log analytics, real-time application monitoring, website search, and more. OpenSearch is an open source, distributed search and analytics suite that is derived from Elasticsearch. Amazon OpenSearch Service is the successor to Amazon Elasticsearch Service. It offers the latest versions of OpenSearch, support for 19 versions of Elasticsearch, and visualization capabilities that are powered by OpenSearch Dashboards and Kibana. Amazon OpenSearch Service currently has tens of thousands of active customers, with hundreds of thousands of clusters under management, processing hundreds of trillions of requests per month.
 
 For more information, see 
