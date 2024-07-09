@@ -12,13 +12,6 @@ This course covers some of the AWS data services that can be used for a solution
 Amazon Simple Storage Service (Amazon S3) is an object storage service that offers scalability, data availability, security, and performance. Customers of all sizes and industries can store and protect virtually any amount of data for any use case, such as data lakes, cloud-native applications, and mobile apps. With cost-effective storage classes and easy-to-use management features, you can optimize costs, organize data, and configure fine-tuned access controls to meet specific business, organizational, and compliance requirements.
 
 
-IMAGE
-
-
-
-
-
-
 The following list details some use cases for Amazon S3:
 
 * **Archive data at the lowest cost:** Move data archives to the Amazon Simple Storage Service Glacier (Amazon S3 Glacier storage classes to lower costs, reduce operational complexities, and gain new insights)
@@ -109,52 +102,15 @@ For more information: [Amazon SageMaker](https://aws.amazon.com/sagemaker/).
 
 It is easy to use, serverless, and abstracted, in the sense that you interact with it by doing API calls. With Amazon Rekognition, you can automate image and video analysis by adding pretrained or customizable computer vision API operations to your applications without building ML models and infrastructure from scratch.
 
-On its own, Amazon Rekognition is not a data analytics service. However, it’s listed here because you can use it as part of a data analytics solution. It is designed to analyze millions of images, streaming, and stored videos within 3 seconds. 
+On its own, Amazon Rekognition is not a data analytics service. However, it’s listed here because you can use it as part of a data analytics solution. It is designed to analyze millions of images, streaming, and stored videos within 3 seconds.
 
-Check out some examples:
+For more information:[Amazon Rekognition](https://aws.amazon.com/rekognition/)
 
+### Amazon Comprehend
 
+Amazon Comprehend is a natural-language processing (NLP) service that uses ML to uncover valuable insights and connections in text, which is instrumental for a data analytics solution. For example, you could mine business and call center analytics or process financial documents. For medical use cases, you can use Amazon Comprehend Medical, which focuses on extracting information accurately and quickly from unstructured medical text.
 
-IMAGE
-
-
-
-
-
-
-
-
-
-
-
-In this image, Amazon Rekognition is detecting objects (such as packages, pets, or people) in real time from live video streams.
-
-
-
-
-
-
-IMAGE
-
-
-
-
-
-
-
-
-In this image, Amazon Rekognition is detecting faces that appear in images and videos, and recognizing attributes (such as open eyes, glasses, and facial hair) for each face.
-
-For more information, see 
-[Amazon Rekognition](https://aws.amazon.com/rekognition/)
-.
-
-Amazon Comprehend
-Amazon Comprehend is a natural-language processing (NLP) service that uses ML to uncover valuable insights and connections in text, which is instrumental for a data analytics solution. For example, you could mine business and call center analytics or process financial documents. For medical use cases, you can use Amazon Comprehend Medical, which focuses on extracting information accurately and quickly from unstructured medical text.For more information, see 
-[Amazon Comprehend](https://aws.amazon.com/comprehend/)
- and 
-[Amazon Comprehend Medical](https://aws.amazon.com/comprehend/medical/)
-.
+For more information: [Amazon Comprehend](https://aws.amazon.com/comprehend/) and [Amazon Comprehend Medical](https://aws.amazon.com/comprehend/medical/).
 
 
 
