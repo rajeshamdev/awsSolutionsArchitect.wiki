@@ -9,6 +9,6 @@
 
 [AWS Architecture Icons](https://aws.amazon.com/architecture/icons/)
 
-[great resource on AWS handson workshop](https://serverlessland.com/learn?type=Workshops)
+[great resource on AWS hands-on workshop](https://serverlessland.com/learn?type=Workshops)
 
 [Terraform Provider - AWS Doc](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
